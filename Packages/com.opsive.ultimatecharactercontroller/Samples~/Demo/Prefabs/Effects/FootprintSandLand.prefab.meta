@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: afbac7ff7d5107345859cf1ee5022438
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Effects/FootprintSandLand.prefab
+  uploadId: 1044758

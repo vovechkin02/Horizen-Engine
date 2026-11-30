@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2b465c13c7e4b6942b9d758557a848f2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/Katana/ThirdPersonKatanaSlash2VFX.prefab
+  uploadId: 1044758

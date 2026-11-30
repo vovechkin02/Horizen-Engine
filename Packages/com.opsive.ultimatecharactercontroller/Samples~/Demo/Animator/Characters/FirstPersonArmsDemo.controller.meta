@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5f8a4061ac162f649a99e566fc2a391a
+timeCreated: 1494247656
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animator/Characters/FirstPersonArmsDemo.controller
+  uploadId: 1044758

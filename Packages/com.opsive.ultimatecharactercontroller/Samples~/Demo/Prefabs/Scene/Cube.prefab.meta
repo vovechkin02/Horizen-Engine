@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b888bb132f364da48ad035b22d266109
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/Cube.prefab
+  uploadId: 1044758

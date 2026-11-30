@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: d7df6b4ef6d21484f993c5407bdbd387
+timeCreated: 1521540308
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Traits/Hitbox.cs
+  uploadId: 1044758

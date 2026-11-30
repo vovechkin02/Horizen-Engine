@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b688cc2b704956d4aaed6907a4418dc0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Audio/Items/Melee/Body/Kick.asset
+  uploadId: 1044758

@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: bb8de77a24a752b45ac2455791f423ad
+timeCreated: 1518730146
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/AnimatorAudioStates/AnimatorAudioStateSet.cs
+  uploadId: 1044758

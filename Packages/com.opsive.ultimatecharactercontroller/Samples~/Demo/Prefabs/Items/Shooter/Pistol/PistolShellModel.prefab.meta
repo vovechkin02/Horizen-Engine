@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a365b86834069274d8e9a5f194f9fafc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/Pistol/PistolShellModel.prefab
+  uploadId: 1044758

@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: 93ef6e19f2d4986489cd37f090456afd
+NativeFormatImporter:
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/Effects/Explosion.mat
+  uploadId: 1044758

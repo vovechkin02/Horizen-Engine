@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0325998cda98782439d9f21fac27a670
+timeCreated: 1511021377
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Shooter/AssaultRifle/UseAssaultRifleFirstPersonPerspectiveItemPreset.asset
+  uploadId: 1044758

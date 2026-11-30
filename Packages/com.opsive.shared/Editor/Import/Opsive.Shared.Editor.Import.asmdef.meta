@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 27cb7fd045e5bb44f8c617ce69325b1d
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Editor/Import/Opsive.Shared.Editor.Import.asmdef
+  uploadId: 1044758

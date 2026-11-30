@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b4e40ac6a4de07f4b8d9675dac8e3ba9
+timeCreated: 1525461549
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animator/Scene/MovingTargetHorizontal.controller
+  uploadId: 1044758

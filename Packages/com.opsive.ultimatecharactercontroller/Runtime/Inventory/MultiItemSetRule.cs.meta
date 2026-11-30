@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: ecb088b640174510837237e1991b5840
+timeCreated: 1658156162
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Inventory/MultiItemSetRule.cs
+  uploadId: 1044758

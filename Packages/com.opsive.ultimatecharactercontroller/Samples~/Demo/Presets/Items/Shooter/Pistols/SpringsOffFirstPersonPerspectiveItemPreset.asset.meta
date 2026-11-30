@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 22f602dad67abdd40ada756e49ff182e
+timeCreated: 1524009297
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Shooter/Pistols/SpringsOffFirstPersonPerspectiveItemPreset.asset
+  uploadId: 1044758

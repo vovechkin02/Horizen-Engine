@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3d8cbcc8480e89a49a249c3fd908a643
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Audio/Items/Shooter/Pistol/PistolReload.asset
+  uploadId: 1044758

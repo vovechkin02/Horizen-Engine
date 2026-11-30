@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4ba3a0d56e6fe164186c41d1797fc3bd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/Wall.prefab
+  uploadId: 1044758

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: eb27672ec5bb4274cab9845111d2d6bb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/StairsSmall.prefab
+  uploadId: 1044758

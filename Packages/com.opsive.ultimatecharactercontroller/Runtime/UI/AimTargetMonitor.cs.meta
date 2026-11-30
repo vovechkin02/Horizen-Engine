@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 01a38f7a22f6484a8f29a037e7439210
+timeCreated: 1631190078
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/UI/AimTargetMonitor.cs
+  uploadId: 1044758

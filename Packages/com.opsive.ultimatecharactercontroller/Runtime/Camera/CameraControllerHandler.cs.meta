@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 17fc15acee3ae0748a3d9254b8292944
+timeCreated: 1554725500
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 45
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Camera/CameraControllerHandler.cs
+  uploadId: 1044758

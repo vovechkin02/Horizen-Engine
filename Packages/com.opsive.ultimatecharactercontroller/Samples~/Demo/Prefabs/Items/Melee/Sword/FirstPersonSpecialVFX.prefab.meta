@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c1977926e3186194588e8246b701e52f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/Sword/FirstPersonSpecialVFX.prefab
+  uploadId: 1044758

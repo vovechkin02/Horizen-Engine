@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4571f8be314626341856ee9e86df682d
+timeCreated: 1525280989
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/AssaultRifle/AssaultRifleProjectile.prefab
+  uploadId: 1044758

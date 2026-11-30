@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3d1c2dc9ff9c46245812cb08ecaa92d4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/UI/ZoneElement.prefab
+  uploadId: 1044758

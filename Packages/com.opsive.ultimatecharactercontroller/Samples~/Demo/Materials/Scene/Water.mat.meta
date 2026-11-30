@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: ec2f7aa23c79e2446aebd6badb380bf1
+timeCreated: 1521730667
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/Scene/Water.mat
+  uploadId: 1044758

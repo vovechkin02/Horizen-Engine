@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 114f00f69d46d2f498d13b6657b0f45b
+timeCreated: 1571226168
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Demo/Scripts/Car/CarUserControl.cs
+  uploadId: 1044758

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: feefcb215eaf5944a97bcd7735ca164c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/Slope.prefab
+  uploadId: 1044758

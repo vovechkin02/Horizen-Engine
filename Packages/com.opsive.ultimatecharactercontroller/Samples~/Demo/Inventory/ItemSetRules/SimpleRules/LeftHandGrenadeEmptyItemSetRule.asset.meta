@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 70917f60f5d649248a82e4cce061f45c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Inventory/ItemSetRules/SimpleRules/LeftHandGrenadeEmptyItemSetRule.asset
+  uploadId: 1044758

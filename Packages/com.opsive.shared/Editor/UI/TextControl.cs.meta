@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: b000c2e74bd84730ac740c3bfbcc1b63
+timeCreated: 1641981635
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Editor/UI/TextControl.cs
+  uploadId: 1044758

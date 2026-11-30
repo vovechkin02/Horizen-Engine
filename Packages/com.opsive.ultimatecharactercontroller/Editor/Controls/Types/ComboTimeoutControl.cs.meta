@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 933005e1773462d4bb61d03302ee5931
+timeCreated: 1650379345
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Editor/Controls/Types/ComboTimeoutControl.cs
+  uploadId: 1044758

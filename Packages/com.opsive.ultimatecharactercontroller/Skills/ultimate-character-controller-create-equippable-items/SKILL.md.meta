@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 590655e6f796b9046857d799691b609b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Skills/ultimate-character-controller-create-equippable-items/SKILL.md
+  uploadId: 1044758

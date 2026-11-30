@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 505b4c56c2f963a448cc7f229e83bda2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Editor/Controls/ViewTypeDrawers/ViewTypeControl.cs
+  uploadId: 1044758

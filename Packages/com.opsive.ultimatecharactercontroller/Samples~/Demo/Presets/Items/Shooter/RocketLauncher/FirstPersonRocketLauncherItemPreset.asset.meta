@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 31598bbf7dd8cc94d96d517d7b7315f2
+timeCreated: 1501186361
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Shooter/RocketLauncher/FirstPersonRocketLauncherItemPreset.asset
+  uploadId: 1044758

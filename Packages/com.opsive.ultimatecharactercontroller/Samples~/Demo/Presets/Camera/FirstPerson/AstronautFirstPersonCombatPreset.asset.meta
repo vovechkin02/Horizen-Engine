@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: cc5516e354e88494ca7affed70deec33
+timeCreated: 1524061938
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Camera/FirstPerson/AstronautFirstPersonCombatPreset.asset
+  uploadId: 1044758

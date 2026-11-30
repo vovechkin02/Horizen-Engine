@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c02e2969283dd6c45a4cb7fd4609f5d1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/Knife/KnifePickup.prefab
+  uploadId: 1044758

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f96820008d706f949b760f4a7244f1f3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Runtime/Audio/Default2DAudioConfig.asset
+  uploadId: 1044758

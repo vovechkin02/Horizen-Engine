@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 35e4a48599fbede4caef3244a9585f81
+timeCreated: 1473985728
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Utility/UnityEngineUtility.cs
+  uploadId: 1044758

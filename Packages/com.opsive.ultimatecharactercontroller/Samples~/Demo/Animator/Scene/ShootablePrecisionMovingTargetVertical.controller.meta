@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 802bf630cbc018541bb684059e7e751d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animator/Scene/ShootablePrecisionMovingTargetVertical.controller
+  uploadId: 1044758

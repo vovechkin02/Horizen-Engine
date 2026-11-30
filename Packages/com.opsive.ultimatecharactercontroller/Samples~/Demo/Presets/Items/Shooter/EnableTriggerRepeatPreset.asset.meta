@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ab7180c9c7d93234883ff29492d3db84
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Shooter/EnableTriggerRepeatPreset.asset
+  uploadId: 1044758

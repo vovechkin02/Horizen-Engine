@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d6c79c0289c0c49488b318609073e4c5
+timeCreated: 1525461549
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animator/Scene/MovingTargetHorizontalReverse.controller
+  uploadId: 1044758

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: f4d2bd5d718915d4092ad634f8ac1f82
+timeCreated: 1523824572
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Character/Effects/EnableBossStompPreset.asset
+  uploadId: 1044758

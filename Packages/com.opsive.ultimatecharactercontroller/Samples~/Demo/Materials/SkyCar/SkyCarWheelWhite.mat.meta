@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e2f7368b4698c2e49abd540476815c0e
+timeCreated: 1571230629
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/SkyCar/SkyCarWheelWhite.mat
+  uploadId: 1044758

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ab4f54a3743411848b6059189ebb22f1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Textures/Scene/Mirror2.renderTexture
+  uploadId: 1044758

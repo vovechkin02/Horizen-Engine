@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: aeee2939e9e1de445b839e498051a270
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/MagicEnemyTarget.prefab
+  uploadId: 1044758

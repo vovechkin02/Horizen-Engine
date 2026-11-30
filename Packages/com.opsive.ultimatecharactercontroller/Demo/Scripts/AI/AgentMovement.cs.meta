@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: db4525879aef5de42ae6a444f0f07efa
+timeCreated: 1546852169
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Demo/Scripts/AI/AgentMovement.cs
+  uploadId: 1044758

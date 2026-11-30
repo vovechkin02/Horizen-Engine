@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 333df0b056d84cb49af890e35fc52734
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Skills/ultimate-character-controller-build-character/SKILL.md
+  uploadId: 1044758

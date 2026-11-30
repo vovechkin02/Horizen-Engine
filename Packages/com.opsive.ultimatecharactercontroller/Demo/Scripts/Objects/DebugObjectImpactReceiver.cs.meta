@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 4cb6959fdee8c9e4f90f0683fc18dc52
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Demo/Scripts/Objects/DebugObjectImpactReceiver.cs
+  uploadId: 1044758

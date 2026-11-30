@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 078bff04ac2aeaa41b5e64d9016a240d
+timeCreated: 1504016360
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Character/FirstPerson/FirstPersonJumpPreset.asset
+  uploadId: 1044758

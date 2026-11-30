@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 3e704e820a055af41b5a98fa3a79f767
+timeCreated: 1500999042
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Objects/CharacterAssist/ItemPickup.cs
+  uploadId: 1044758

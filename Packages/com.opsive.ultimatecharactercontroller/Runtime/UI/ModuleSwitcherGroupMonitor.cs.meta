@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: c8dbe6ea57984038b2e15fa999e22ccc
+timeCreated: 1658934262
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/UI/ModuleSwitcherGroupMonitor.cs
+  uploadId: 1044758

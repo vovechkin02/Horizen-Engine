@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4a06fe682d511f14ea708ae61a985b92
+timeCreated: 1518385747
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/UI/InputSystemOnScreenControls.prefab
+  uploadId: 1044758

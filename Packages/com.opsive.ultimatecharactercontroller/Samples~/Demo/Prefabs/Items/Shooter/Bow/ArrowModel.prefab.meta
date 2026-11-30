@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 90d249b675ae0fe4098786ce08a17235
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/Bow/ArrowModel.prefab
+  uploadId: 1044758

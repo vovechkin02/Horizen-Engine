@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 722675f93069486c8afdd01d5a2027e2
+timeCreated: 1665739948
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Demo/Scripts/Generic/TransformTweenLoops.cs
+  uploadId: 1044758

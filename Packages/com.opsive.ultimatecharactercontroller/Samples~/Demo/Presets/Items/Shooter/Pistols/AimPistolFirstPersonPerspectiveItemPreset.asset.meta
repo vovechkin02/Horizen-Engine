@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a249d93df21def141aec91c1278966bd
+timeCreated: 1502979938
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Shooter/Pistols/AimPistolFirstPersonPerspectiveItemPreset.asset
+  uploadId: 1044758

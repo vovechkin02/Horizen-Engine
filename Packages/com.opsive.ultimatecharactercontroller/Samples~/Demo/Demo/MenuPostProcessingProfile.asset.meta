@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6ceaea446c6f76f43a48ee8800e8332f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Demo/MenuPostProcessingProfile.asset
+  uploadId: 1044758

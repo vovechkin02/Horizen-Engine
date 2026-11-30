@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2c92360676a38764b85e3677ce4db20e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/Characters/Atlas/Hands.mat
+  uploadId: 1044758

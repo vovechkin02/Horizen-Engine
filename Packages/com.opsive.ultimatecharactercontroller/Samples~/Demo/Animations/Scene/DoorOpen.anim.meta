@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 114bd93c92bb98549889a124d685961f
+timeCreated: 1520786635
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animations/Scene/DoorOpen.anim
+  uploadId: 1044758

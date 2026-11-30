@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: da41a8dd3b5ec434a802d9b5a2a0a777
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15277
+  packageName: Behavior Designer - Behavior Trees for Everyone
+  packageVersion: 1.7.15
+  assetPath: Assets/Behavior Designer/Runtime/BehaviorDesigner.Runtime.dll
+  uploadId: 993930

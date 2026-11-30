@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5a172a2319fad0a43bde65272c92977e
+timeCreated: 1518114419
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/DeathItemPreset.asset
+  uploadId: 1044758

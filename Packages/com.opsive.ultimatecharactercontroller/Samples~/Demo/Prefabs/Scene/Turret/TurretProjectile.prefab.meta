@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 78c43755894ccbb46b928e26cef38761
+timeCreated: 1525280989
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/Turret/TurretProjectile.prefab
+  uploadId: 1044758

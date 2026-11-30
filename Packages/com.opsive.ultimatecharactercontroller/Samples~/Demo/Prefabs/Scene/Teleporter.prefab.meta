@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a5ff241bf429b2d4c80a67852600d10d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/Teleporter.prefab
+  uploadId: 1044758

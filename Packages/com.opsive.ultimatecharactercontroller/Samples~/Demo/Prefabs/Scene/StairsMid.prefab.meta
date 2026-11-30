@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5587930eb5c19594e94f8a88e74acdda
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/StairsMid.prefab
+  uploadId: 1044758

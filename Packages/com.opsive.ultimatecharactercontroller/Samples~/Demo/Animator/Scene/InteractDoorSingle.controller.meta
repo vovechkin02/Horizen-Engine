@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 49f517c8e05491944a4eba5f72f8b2cd
+timeCreated: 1514928893
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animator/Scene/InteractDoorSingle.controller
+  uploadId: 1044758

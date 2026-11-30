@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a8d50ac4b54bb7e468e32d6f366f7a7c
+timeCreated: 1495902634
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Character/FirstPerson/FirstPersonUltimateCharacterLocomotionPreset.asset
+  uploadId: 1044758

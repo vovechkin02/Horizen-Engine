@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 20c6b8d9f56141809ed3ae1b2645d941
+timeCreated: 1654269844
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/Actions/Effect/InvokeUnityEvent.cs
+  uploadId: 1044758

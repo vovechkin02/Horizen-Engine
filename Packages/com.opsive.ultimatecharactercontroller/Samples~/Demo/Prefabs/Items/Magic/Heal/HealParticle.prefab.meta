@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2fec89f006670f943a2630fc4e340df4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Magic/Heal/HealParticle.prefab
+  uploadId: 1044758

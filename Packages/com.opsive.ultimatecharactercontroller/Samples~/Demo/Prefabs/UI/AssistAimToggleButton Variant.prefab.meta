@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 88e7a3f40cb8e0e4eb4b9c98c33581a6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/UI/AssistAimToggleButton Variant.prefab
+  uploadId: 1044758

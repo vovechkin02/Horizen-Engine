@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: a53ff25bbf3b9b84abd4ea9df9541f1b
+timeCreated: 1561229987
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Networking/INetworkDestructibleMonitor.cs
+  uploadId: 1044758

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c55641033590b5f41b8db69f012503b2
+timeCreated: 1492198222
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animator/Characters/LeftUpperbodyMask.mask
+  uploadId: 1044758

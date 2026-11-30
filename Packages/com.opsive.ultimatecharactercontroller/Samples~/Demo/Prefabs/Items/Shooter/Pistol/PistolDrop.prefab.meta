@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 49603348ee5a4b743ad1cbb5f7449a16
+timeCreated: 1529960519
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/Pistol/PistolDrop.prefab
+  uploadId: 1044758

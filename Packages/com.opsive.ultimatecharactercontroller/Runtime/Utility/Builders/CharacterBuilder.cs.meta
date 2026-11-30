@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: c8e62d4b86ca89c40801df9a6e4900d9
+timeCreated: 1503625699
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Utility/Builders/CharacterBuilder.cs
+  uploadId: 1044758

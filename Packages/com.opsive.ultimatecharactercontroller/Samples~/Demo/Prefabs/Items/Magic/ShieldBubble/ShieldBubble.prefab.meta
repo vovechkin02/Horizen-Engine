@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c61d1063e93b5224b8fc4bac6ee29f93
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Magic/ShieldBubble/ShieldBubble.prefab
+  uploadId: 1044758

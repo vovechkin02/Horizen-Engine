@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 6bf49a6769364ca4998b17310df6935a
+timeCreated: 1619689476
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Traits/Damage/DamagePopup.cs
+  uploadId: 1044758

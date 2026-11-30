@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 302ae37f283ae30418752e9a69b53292
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/Shotgun/Shell.prefab
+  uploadId: 1044758

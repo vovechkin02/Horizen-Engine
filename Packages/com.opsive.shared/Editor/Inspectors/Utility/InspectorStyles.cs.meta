@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: ef549d37b14e8f149ba80aaf561469b9
+timeCreated: 1533758490
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Editor/Inspectors/Utility/InspectorStyles.cs
+  uploadId: 1044758

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: fa9db3884a0ac1c4cb1e42df78f6af6b
+timeCreated: 1521734651
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/SurfaceSystem/SurfaceEffects/LandOnTile.asset
+  uploadId: 1044758

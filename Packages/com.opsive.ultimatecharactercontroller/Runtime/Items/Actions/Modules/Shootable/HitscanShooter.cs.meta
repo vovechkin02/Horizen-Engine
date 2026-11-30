@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 2974760746ec467282f0344e7a97705e
+timeCreated: 1643798481
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/Actions/Modules/Shootable/HitscanShooter.cs
+  uploadId: 1044758

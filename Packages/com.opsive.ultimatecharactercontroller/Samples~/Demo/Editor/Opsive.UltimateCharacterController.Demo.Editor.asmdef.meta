@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 7327164f95b728443a7705e47c4c6c13
+timeCreated: 1545599803
+licenseType: Store
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Editor/Opsive.UltimateCharacterController.Demo.Editor.asmdef
+  uploadId: 1044758

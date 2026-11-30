@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2fea74b20da5e4446b7123824b4caff9
+timeCreated: 1528848746
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Shooter/Bow/BowCharacterIKPreset.asset
+  uploadId: 1044758

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 91d8e1b449d34974fb7ebd55e7c25e99
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/ObjectMaps/DemoStateNameMapEditable.csv
+  uploadId: 1044758

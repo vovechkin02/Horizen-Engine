@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b18a0f9c6690a9b42b351fb992e8c5c2
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Skills/ultimate-character-controller-configure-camera/SKILL.md
+  uploadId: 1044758

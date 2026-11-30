@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e7b6d646345c63a449934edf4c8daaad
+timeCreated: 1514928893
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animator/Items/Shotgun.controller
+  uploadId: 1044758

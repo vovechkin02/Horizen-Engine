@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 89198b56f3671b54694afa9d7636aea3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Editor/Inspectors/StateSystem/PersistablePresetInspector.cs
+  uploadId: 1044758

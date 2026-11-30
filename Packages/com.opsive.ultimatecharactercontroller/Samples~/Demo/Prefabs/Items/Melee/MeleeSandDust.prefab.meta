@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 23fd5acacdc863c4d8b468eba377b32d
+timeCreated: 1508458050
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/MeleeSandDust.prefab
+  uploadId: 1044758

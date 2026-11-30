@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1abf7ca319beca74d8b6c208b8c44128
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/SniperRifle/Shell.prefab
+  uploadId: 1044758

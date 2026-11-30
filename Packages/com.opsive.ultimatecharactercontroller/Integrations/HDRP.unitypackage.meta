@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d85bbc3a58fa48d4198fce75244d0532
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Integrations/HDRP.unitypackage
+  uploadId: 1044758

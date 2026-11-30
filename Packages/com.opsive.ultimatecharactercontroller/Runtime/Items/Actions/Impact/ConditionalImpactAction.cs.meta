@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 7e22b7b8f9c341bdabcc848d4f25ea95
+timeCreated: 1681822722
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/Actions/Impact/ConditionalImpactAction.cs
+  uploadId: 1044758

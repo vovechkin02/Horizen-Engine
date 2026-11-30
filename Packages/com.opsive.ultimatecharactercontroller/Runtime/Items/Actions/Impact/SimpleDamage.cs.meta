@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 90539547d5d344688c6aad8dd9b57b75
+timeCreated: 1650282940
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/Actions/Impact/SimpleDamage.cs
+  uploadId: 1044758

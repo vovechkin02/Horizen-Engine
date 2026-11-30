@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cc2f7207bc2e1b3429519ff2dd93d291
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Audio/Items/Shooter/Bow/BowRelease.asset
+  uploadId: 1044758

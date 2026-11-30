@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d921025ecbababd43b17931b6ffe2cd0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/MagicAllyTarget.prefab
+  uploadId: 1044758

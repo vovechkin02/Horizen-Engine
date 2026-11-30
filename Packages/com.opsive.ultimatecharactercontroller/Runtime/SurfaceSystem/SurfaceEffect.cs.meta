@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 1c9437dfa59d0164c89d59c14938f889
+timeCreated: 1508164996
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {fileID: 2800000, guid: c596edb1305969e4c9bf7d24926cd658, type: 3}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/SurfaceSystem/SurfaceEffect.cs
+  uploadId: 1044758

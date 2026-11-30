@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: df942931d1b546e7919015818e3067db
+timeCreated: 1645628239
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/Actions/Modules/Shootable/ReloaderModule.cs
+  uploadId: 1044758

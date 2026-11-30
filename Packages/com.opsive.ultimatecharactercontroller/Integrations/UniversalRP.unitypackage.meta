@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 95d1ccc37ca9fa7438a710a8e25867cf
+timeCreated: 1576175142
+licenseType: Store
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Integrations/UniversalRP.unitypackage
+  uploadId: 1044758

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 83c65ebb27d0d3d4d9a9720948baa3db
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/Characters/Rhea/RheaHands.mat
+  uploadId: 1044758

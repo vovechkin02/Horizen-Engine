@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 90135ec629da30849bcfc65a972c9f06
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Camera/DisablePerspectiveSwitchCameraControllerPreset.asset
+  uploadId: 1044758

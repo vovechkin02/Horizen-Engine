@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3c20c83e67f2cc34a8af4b887fd56daf
+timeCreated: 1524079580
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Character/FirstPerson/CrazyCowboyUltimateCharacterLocomotionPreset.asset
+  uploadId: 1044758

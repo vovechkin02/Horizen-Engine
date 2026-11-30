@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e9f9ae808ad23ea40a4fbcc02ce29a89
+timeCreated: 1535649678
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Camera/FirstPerson/ForwardOffsetFirstPersonFreeLookPreset.asset
+  uploadId: 1044758

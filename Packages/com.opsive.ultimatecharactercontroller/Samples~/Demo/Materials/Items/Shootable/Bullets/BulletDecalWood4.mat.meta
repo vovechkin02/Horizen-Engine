@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: e3528348c963a7e439768823ea5160f4
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/Items/Shootable/Bullets/BulletDecalWood4.mat
+  uploadId: 1044758

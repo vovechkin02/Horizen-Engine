@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f57fd20265cc6d64d8dfe5085cc65ffe
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/Pistol/PistolClipModel.prefab
+  uploadId: 1044758

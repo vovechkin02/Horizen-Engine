@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 106a046b274f61e4ba978e578aacad61
+timeCreated: 1560435673
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Networking/RemotePlayerPerspectiveMonitor.cs
+  uploadId: 1044758

@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 48139d3c1a44685438071e66f07f7898
+timeCreated: 1544398831
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Character/Abilities/Starters/ComboTimeout.cs
+  uploadId: 1044758

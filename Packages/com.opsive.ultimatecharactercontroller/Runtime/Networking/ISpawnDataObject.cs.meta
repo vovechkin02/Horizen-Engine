@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 634e59723e2f045448955d6410139b53
+timeCreated: 1558053566
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Networking/ISpawnDataObject.cs
+  uploadId: 1044758

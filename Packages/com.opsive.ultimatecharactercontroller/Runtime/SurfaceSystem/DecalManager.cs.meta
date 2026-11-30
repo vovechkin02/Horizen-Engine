@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 8b17e11b4e85729449b773c74f06daef
+timeCreated: 1508769295
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/SurfaceSystem/DecalManager.cs
+  uploadId: 1044758

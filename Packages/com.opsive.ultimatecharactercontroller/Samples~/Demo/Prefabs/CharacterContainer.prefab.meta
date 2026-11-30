@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 46b936003a8f29243b4c1d9fd483fd3d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/CharacterContainer.prefab
+  uploadId: 1044758

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 34c8402639b4ef4458eeeeb9e3eaa07e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Audio/Items/Shooter/SniperRifle/SniperRifleEquip.asset
+  uploadId: 1044758

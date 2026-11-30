@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 497d1ebd0ae6d364e8c44c051c0bef36
+timeCreated: 1571230629
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/SkyCar/SkyCarBodyNavy.mat
+  uploadId: 1044758

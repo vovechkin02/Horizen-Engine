@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 651fb6fd6b3de1c4d9b2ac010e2c11c8
+timeCreated: 1525461236
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animator/Scene/MovingTargetVertical.controller
+  uploadId: 1044758

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8a25a8615fd86f94b9f292417ed36aac
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Melee/DisableAnimatorAudioStatePreset.asset
+  uploadId: 1044758

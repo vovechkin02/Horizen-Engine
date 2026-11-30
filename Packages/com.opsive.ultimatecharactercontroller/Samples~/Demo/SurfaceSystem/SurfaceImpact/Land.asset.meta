@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: caee910e74385d741bbea4e183f07e87
+timeCreated: 1521765445
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/SurfaceSystem/SurfaceImpact/Land.asset
+  uploadId: 1044758

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c09dfade57437974c8863b39f005d5ca
+timeCreated: 1473039929
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/Scene/GridMain.mat
+  uploadId: 1044758

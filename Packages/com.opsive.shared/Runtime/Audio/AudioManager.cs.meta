@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: b2f7e9e36b9c7a248900ca825db6b0c5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: -550
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Runtime/Audio/AudioManager.cs
+  uploadId: 1044758

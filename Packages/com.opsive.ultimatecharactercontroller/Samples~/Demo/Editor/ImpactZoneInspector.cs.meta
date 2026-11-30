@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: fe8e8188b7b4497c901d844b546570ea
+timeCreated: 1661866824
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Editor/ImpactZoneInspector.cs
+  uploadId: 1044758

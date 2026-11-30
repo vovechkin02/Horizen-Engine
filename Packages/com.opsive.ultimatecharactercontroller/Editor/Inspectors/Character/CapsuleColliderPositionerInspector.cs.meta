@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 4745dff8174cb0749a331d4d76facb09
+timeCreated: 1508890475
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Editor/Inspectors/Character/CapsuleColliderPositionerInspector.cs
+  uploadId: 1044758

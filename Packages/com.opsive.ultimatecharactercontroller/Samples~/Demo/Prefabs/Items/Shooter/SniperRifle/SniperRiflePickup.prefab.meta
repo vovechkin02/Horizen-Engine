@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6f3f00ab9aa6282458e3019ccb31d53f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/SniperRifle/SniperRiflePickup.prefab
+  uploadId: 1044758

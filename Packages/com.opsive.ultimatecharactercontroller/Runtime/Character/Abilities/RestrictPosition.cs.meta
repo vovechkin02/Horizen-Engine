@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 8e30f187474bc5444bbb7bf73696da90
+timeCreated: 1506284992
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Character/Abilities/RestrictPosition.cs
+  uploadId: 1044758

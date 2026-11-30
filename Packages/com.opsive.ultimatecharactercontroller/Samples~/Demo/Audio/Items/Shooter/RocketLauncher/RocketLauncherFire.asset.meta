@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2db9fdd945fcea7478fd4f7e2a2df85a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Audio/Items/Shooter/RocketLauncher/RocketLauncherFire.asset
+  uploadId: 1044758

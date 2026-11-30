@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4c94f152969c7e746ac9e20a776bce51
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Materials/Items/Shootable/AssaultRifle/MuzzleFlash.mat
+  uploadId: 1044758

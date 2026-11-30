@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 131c11ae64ed97d42be2e992c44dd497
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/Shield/ShieldPickup.prefab
+  uploadId: 1044758

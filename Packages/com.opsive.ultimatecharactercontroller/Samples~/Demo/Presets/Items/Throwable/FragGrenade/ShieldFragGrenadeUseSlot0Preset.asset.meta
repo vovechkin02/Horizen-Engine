@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d0c38bcf2b0809748b46194d75ba5e35
+timeCreated: 1510325796
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Throwable/FragGrenade/ShieldFragGrenadeUseSlot0Preset.asset
+  uploadId: 1044758

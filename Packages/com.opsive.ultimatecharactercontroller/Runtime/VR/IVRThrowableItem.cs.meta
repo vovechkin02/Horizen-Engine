@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: e03eb113bf1e3604fafc35174105ecb4
+timeCreated: 1562680355
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/VR/IVRThrowableItem.cs
+  uploadId: 1044758

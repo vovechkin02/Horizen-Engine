@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: cd73ae2da8545f244a2f68adbd514b57
+timeCreated: 1653576317
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/Actions/ShieldAction.cs
+  uploadId: 1044758

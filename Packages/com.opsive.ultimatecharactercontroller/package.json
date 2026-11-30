@@ -1,0 +1,28 @@
+{
+  "name": "com.opsive.ultimatecharactercontroller",
+  "version": "3.3.9",
+  "displayName": "Ultimate Character Controller",
+  "description": "The Ultimate Character Controller is a professional, kinematic character controller designed for flexibility, modularity, and performance.",
+  "documentationUrl": "https://opsive.com/support/documentation/ultimate-character-controller/",
+  "author": {
+    "name": "Opsive",
+    "email": "support@opsive.com",
+    "url": "https://opsive.com"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Demo scene using the universal render pipeline",
+      "path": "Samples~/Demo"
+    }
+  ],
+  "dependencies": {
+    "com.opsive.shared": "2.0.0",
+    "com.unity.modules.terrain": "1.0.0",
+    "com.unity.modules.ai": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.terrainphysics": "1.0.0",
+    "com.unity.modules.vehicles": "1.0.0"
+  }
+}

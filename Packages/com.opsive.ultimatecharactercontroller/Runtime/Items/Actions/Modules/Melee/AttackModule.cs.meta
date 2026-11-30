@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: c03184ce5dd44097b3cd8c2762e710e3
+timeCreated: 1646233271
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/Actions/Modules/Melee/AttackModule.cs
+  uploadId: 1044758

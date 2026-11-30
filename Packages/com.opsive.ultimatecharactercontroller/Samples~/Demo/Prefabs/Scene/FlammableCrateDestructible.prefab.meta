@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 74e23cac96e708f4e9c00cce84939602
+timeCreated: 1524776727
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/FlammableCrateDestructible.prefab
+  uploadId: 1044758

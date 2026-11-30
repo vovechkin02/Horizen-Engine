@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 10088630a24c1514f99bc290e02c7b32
+timeCreated: 1518280555
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 700
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/UI/ItemMonitor.cs
+  uploadId: 1044758

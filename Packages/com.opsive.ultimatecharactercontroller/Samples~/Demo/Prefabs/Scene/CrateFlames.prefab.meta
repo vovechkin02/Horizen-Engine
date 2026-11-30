@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5eed7db2dd4e39f41890e22389ef9831
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/CrateFlames.prefab
+  uploadId: 1044758

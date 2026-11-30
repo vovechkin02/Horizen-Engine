@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b9ed63aabed3df54e95832c4b3cdbb09
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Character/FirstPerson/DrunkPersonUnityInputSystemPreset.asset
+  uploadId: 1044758

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ef80bb3e228b7634baf2554327ccbd15
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/Katana/KatanaDrop.prefab
+  uploadId: 1044758

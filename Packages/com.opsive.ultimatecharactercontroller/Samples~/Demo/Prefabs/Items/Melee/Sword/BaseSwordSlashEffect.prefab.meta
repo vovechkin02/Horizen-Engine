@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e33b175c2e4cb054db81d0860d38d7d8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/Sword/BaseSwordSlashEffect.prefab
+  uploadId: 1044758

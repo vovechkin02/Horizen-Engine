@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9c1c5732af6c4954ca1ae8a04368a037
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/Bow/BowPickup.prefab
+  uploadId: 1044758

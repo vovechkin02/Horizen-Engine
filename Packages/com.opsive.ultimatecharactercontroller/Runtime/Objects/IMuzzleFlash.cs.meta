@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: ead532af049a19e4b8e8b6c7398bdbd6
+timeCreated: 1518644530
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Objects/IMuzzleFlash.cs
+  uploadId: 1044758

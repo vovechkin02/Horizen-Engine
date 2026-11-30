@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d1a86955b5a11fe4297e21d99e50c620
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Demo/Grass.terrainlayer
+  uploadId: 1044758

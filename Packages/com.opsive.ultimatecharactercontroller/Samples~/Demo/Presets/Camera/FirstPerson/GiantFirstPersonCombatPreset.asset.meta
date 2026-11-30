@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4ecc3269bc8563e489937dea0a0d79ca
+timeCreated: 1524079649
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Camera/FirstPerson/GiantFirstPersonCombatPreset.asset
+  uploadId: 1044758

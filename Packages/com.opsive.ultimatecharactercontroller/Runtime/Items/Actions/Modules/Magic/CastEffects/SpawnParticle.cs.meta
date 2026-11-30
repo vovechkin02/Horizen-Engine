@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 2b45f9e384b64ac0b8ef4dbf483da0eb
+timeCreated: 1650037488
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Items/Actions/Modules/Magic/CastEffects/SpawnParticle.cs
+  uploadId: 1044758

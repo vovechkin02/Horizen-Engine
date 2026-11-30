@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 733397e0c12fcc3428fde4709fce2863
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/Katana/BaseKatanaSlashEffect.prefab
+  uploadId: 1044758

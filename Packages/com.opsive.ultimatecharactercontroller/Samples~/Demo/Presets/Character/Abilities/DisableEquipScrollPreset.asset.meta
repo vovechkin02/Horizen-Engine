@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7fc62d3306c0d9142a7064d87fd77228
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Character/Abilities/DisableEquipScrollPreset.asset
+  uploadId: 1044758

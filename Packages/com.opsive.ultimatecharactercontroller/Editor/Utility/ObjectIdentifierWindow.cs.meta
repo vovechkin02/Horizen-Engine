@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 719f12ed5189449ab760b5f3caaaedc9
+timeCreated: 1643036123
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Editor/Utility/ObjectIdentifierWindow.cs
+  uploadId: 1044758

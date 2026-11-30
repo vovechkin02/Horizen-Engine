@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3c76bbacbb4f07a49a68ededf405b435
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Animations/Scene/Boat.anim
+  uploadId: 1044758

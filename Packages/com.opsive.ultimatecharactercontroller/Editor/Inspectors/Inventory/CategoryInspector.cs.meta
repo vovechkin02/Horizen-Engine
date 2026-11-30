@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 397e3da86b910ea49b481a7bb78ff49e
+timeCreated: 1501082628
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Editor/Inspectors/Inventory/CategoryInspector.cs
+  uploadId: 1044758

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 05475f3fb989efd40b321a23bfa2a1bc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Shooter/Pistols/DualPistolsSimpleReloaderPreset.asset
+  uploadId: 1044758

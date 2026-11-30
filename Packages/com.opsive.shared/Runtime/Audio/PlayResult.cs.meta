@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 160cc3b06f024c869f42b76a1247f095
+timeCreated: 1624640438
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Runtime/Audio/PlayResult.cs
+  uploadId: 1044758

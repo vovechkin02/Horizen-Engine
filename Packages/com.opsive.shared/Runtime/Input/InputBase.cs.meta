@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 558cf5f9fd072484e9e1f15a01a0b366
+timeCreated: 1481260746
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Runtime/Input/InputBase.cs
+  uploadId: 1044758

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b23a9704fc828694e8abf1e2367566c5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/Pistol/PistolWeaponBase.prefab
+  uploadId: 1044758

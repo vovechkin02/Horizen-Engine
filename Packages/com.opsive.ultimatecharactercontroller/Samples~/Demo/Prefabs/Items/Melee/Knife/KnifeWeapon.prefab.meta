@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1c3025b16c407bd458255437369629b9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Melee/Knife/KnifeWeapon.prefab
+  uploadId: 1044758

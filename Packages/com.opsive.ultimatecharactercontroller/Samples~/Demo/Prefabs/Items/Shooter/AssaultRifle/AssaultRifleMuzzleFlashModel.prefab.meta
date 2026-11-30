@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d6de7609d258d144d997e60278621f2c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Items/Shooter/AssaultRifle/AssaultRifleMuzzleFlashModel.prefab
+  uploadId: 1044758

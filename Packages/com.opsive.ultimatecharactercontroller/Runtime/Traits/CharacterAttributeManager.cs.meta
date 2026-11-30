@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: df200e1d8fe84c94c8197ca6755a89d7
+timeCreated: 1518722169
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: -180
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Runtime/Traits/CharacterAttributeManager.cs
+  uploadId: 1044758

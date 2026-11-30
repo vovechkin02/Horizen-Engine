@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7fb6be9ae6aabf34dbcdfa449af3f06d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Camera/FirstPerson/FirstPersonFreeLookCameraControllerPreset.asset
+  uploadId: 1044758

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ea5b2c8b24863a842a81aa2e3a76f750
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/Scene/HalfWall.prefab
+  uploadId: 1044758

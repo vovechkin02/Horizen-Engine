@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: d0b3bdccc78ae4e4db1f00a2c82783b6
+timeCreated: 1504636212
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: -300
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.shared/Runtime/Game/ObjectPool.cs
+  uploadId: 1044758

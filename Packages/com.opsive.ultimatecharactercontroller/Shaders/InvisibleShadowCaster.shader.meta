@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 16904b03b50c50540b7b153bca816ca8
+timeCreated: 1492469966
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Shaders/InvisibleShadowCaster.shader
+  uploadId: 1044758

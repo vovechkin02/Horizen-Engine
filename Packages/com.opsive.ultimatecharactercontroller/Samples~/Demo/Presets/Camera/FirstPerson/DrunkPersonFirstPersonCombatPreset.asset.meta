@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a997860fdda769047acc11f528ffffc2
+timeCreated: 1524061938
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Camera/FirstPerson/DrunkPersonFirstPersonCombatPreset.asset
+  uploadId: 1044758

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 34bfa680d9ee91842aa23038c4386bbe
+timeCreated: 1502979938
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Presets/Items/Shooter/Pistols/DualPistolsFirstPersonPerspectiveItemPreset.asset
+  uploadId: 1044758

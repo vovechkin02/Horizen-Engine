@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f80485c8636f8a04fa48d09f20d71be4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Inventory/ItemSetRules/SimpleRules/RightHandMeleeItemSetRule.asset
+  uploadId: 1044758

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 28e87413021007e448a5328a4cba52b0
+timeCreated: 1521734651
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/SurfaceSystem/SurfaceEffects/JumpOnWood.asset
+  uploadId: 1044758

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 41edf11d5c5dfe0419c54a761e15ab0f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 233711
+  packageName: 'UFPS: Ultimate FPS'
+  packageVersion: 3.3.9
+  assetPath: Packages/com.opsive.ultimatecharactercontroller/Samples~/Demo/Prefabs/UI/EquipmentToggleButton.prefab
+  uploadId: 1044758
