@@ -30,7 +30,7 @@ namespace Opsive.UltimateCharacterController.Items.Actions
         [Tooltip("Should an impact be applied when the weapon is hit by another object?")]
         [SerializeField] protected bool m_ApplyImpact = true;
         [Tooltip("Specifies the animator and audio state for when the shield is impacted by another object.")]
-        [SerializeField] protected AnimatorAudioStateSet m_ImpactAnimatorAudioStateSet = new AnimatorAudioStateSet();
+        [SerializeField] protected AnimatorAudioStateSet m_ImpactAnimatorAudioStateSet = new AnimatorAudioStateSet(0);
         [Tooltip("Specifies if the item should wait for the OnAnimatorItemImpactComplete animation event or wait for the specified duration before completing the impact.")]
         [SerializeField] protected AnimationSlotEventTrigger m_ImpactCompleteEvent = new AnimationSlotEventTrigger(false, 0.2f);
         [Tooltip("The name of the shield's durability attribute. When the durability reaches 0 the shield will not absorb any damage.")]

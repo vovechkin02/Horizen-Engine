@@ -1,0 +1,187 @@
+<linker>
+  <assembly fullname="Opsive.UltimateCharacterController">
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable.ProjectileShooter" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable.SpawnProjectile" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Melee.SphereOverlapCollision" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Melee.SimpleAttack" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Melee.GenericMeleeImpactModule" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Throwable.ProjectileThrower" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Throwable.SpawnProjectile" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Throwable.GenericThrowableImpactModule" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Magic.SimpleCaster" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Magic.CastEffects.PhysicsCast" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Magic.GenericMagicImpactModule" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable.HitscanShooter" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable.GenericReloader" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable.SimpleClip" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable.ShootableClipModule" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable.ShootableShooterModule" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable.ShootableReloaderModule" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Items.Actions.Modules.ActionModule" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.AI.NavMeshAgentMovement" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.AI.PathfindingMovement" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Ability" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.AlignToGravityZone" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.AlignToGround" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.AssistAim" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.DamageVisualization" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.DetectGroundAbilityBase" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.DetectObjectAbilityBase" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Die" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Drive" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Fall" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Generic" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.HeightChange" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Idle" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.ImpactKnockBack" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Interact" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.ItemEquipVerifier" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.Aim" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.Block" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.Drop" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.EquipNext" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.EquipPrevious" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.EquipScroll" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.EquipSwitcher" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.EquipUnequip" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.InAirMeleeUse" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.ItemAbility" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.ItemSetAbilityBase" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.MeleeCounterAttack" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.Reload" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.ToggleEquip" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Items.Use" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Jump" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.LookAt" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.MoveTowards" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.MoveWithObject" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Pickup" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.QuickStart" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.QuickStop" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.QuickTurn" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Ragdoll" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.RestrictPosition" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.RestrictRotation" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Revive" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Ride" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Rideable" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.RotateTowards" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.Slide" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.SpeedChange" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.StopMovementAnimation" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.StoredInputAbilityBase" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Abilities.TargetOrbit" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.CharacterLocomotion" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Effects.BossStomp" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Effects.Effect" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Effects.PlayAudioClip" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.Effects.Shake" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.MovementTypes.MovementType" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.Character.UltimateCharacterLocomotion" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.FirstPersonController.Character.Abilities.Lean" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.FirstPersonController.Character.MovementTypes.Combat" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.FirstPersonController.Character.MovementTypes.FreeLook" preserve="all" />
+      <type fullname="Opsive.UltimateCharacterController.FirstPersonController.Camera.ViewTypes.Combat" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.FirstPersonController.Camera.ViewTypes.FreeLook" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.FirstPersonController.Camera.ViewTypes.TransformLook" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.FirstPersonController.Camera.ViewTypes.FirstPerson" preserve="all" />
+</assembly>
+  <assembly fullname="Opsive.UltimateCharacterController.AddOns" ignoreIfMissing="1">
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Agility.Balance" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Agility.Crawl" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Agility.Dodge" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Agility.Hang" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Agility.LedgeStrafe" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Agility.Roll" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Agility.Vault" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Climbing.Climb" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Climbing.FreeClimb" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Climbing.LadderClimb" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Climbing.ShortClimb" preserve="all" />
+    <type fullname="Opsive.UltimateCharacterController.AddOns.Climbing.TraversalClimb" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Behavior">
+    <type fullname="Unity.Behavior.BehaviorGraph" preserve="all" />
+    <type fullname="Unity.Behavior.BehaviorGraphModule" preserve="all" />
+    <type fullname="Unity.Behavior.Node" preserve="all" />
+    <type fullname="Unity.Behavior.Composite" preserve="all" />
+    <type fullname="Unity.Behavior.Modifier" preserve="all" />
+    <type fullname="Unity.Behavior.BlackboardVariable" preserve="all" />
+    <type fullname="Unity.Behavior.BlackboardVariable`1" preserve="all" />
+    <type fullname="Unity.Behavior.Blackboard" preserve="all" />
+    <type fullname="Unity.Behavior.BlackboardReference" preserve="all" />
+    <type fullname="Unity.Behavior.Start" preserve="all" />
+    <type fullname="Unity.Behavior.SequenceComposite" preserve="all" />
+    <type fullname="Unity.Behavior.SelectorComposite" preserve="all" />
+    <type fullname="Unity.Behavior.ParallelAllComposite" preserve="all" />
+    <type fullname="Unity.Behavior.ParallelAnyComposite" preserve="all" />
+    <type fullname="Unity.Behavior.ParallelAnySuccess" preserve="all" />
+    <type fullname="Unity.Behavior.RandomComposite" preserve="all" />
+    <type fullname="Unity.Behavior.InverterModifier" preserve="all" />
+    <type fullname="Unity.Behavior.SucceederModifier" preserve="all" />
+    <type fullname="Unity.Behavior.RepeaterModifier" preserve="all" />
+    <type fullname="Unity.Behavior.TimeOutModifier" preserve="all" />
+    <type fullname="Unity.Behavior.CooldownModifier" preserve="all" />
+    <type fullname="Unity.Behavior.WaitAction" preserve="all" />
+    <type fullname="WaitFramesAction" preserve="all" />
+    <type fullname="Unity.Behavior.WaitRangeAction" preserve="all" />
+    <type fullname="Unity.Behavior.SetVariableValueAction" preserve="all" />
+    <type fullname="Unity.Behavior.ConditionalGuardAction" preserve="all" />
+    <type fullname="Unity.Behavior.VariableComparisonCondition" preserve="all" />
+    <type fullname="Unity.Behavior.Condition" preserve="all" />
+    <type fullname="Unity.Behavior.LogMessageToConsoleAction" preserve="all" />
+    <type fullname="Unity.Behavior.RunSubgraphDynamic" preserve="all" />
+    <type fullname="Unity.Behavior.EventChannelBase" preserve="all" />
+    <type fullname="Unity.Behavior.RuntimeSerializationUtility" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Behavior.SerializableGUID" preserve="all" />
+  <assembly fullname="Horizen.Runtime">
+    <type fullname="Horizen.Characters.Inventory.RecipeHitboxCollision" preserve="all" />
+    <type fullname="Horizen.Characters.Control.LuaAbility" preserve="all" />
+    <type fullname="Horizen.Characters.Control.LuaEffect" preserve="all" />
+    <type fullname="Horizen.Characters.Control.LuaFirstPersonMovement" preserve="all" />
+    <type fullname="Horizen.Characters.Control.LuaThirdPersonMovement" preserve="all" />
+    <type fullname="Horizen.Characters.Control.RuntimeBossStomp" preserve="all" />
+    <type fullname="Horizen.Characters.Control.RuntimeAudioClipEffect" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Lua.LuaActionNode" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Lua.LuaModifierNode" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Lua.LuaCompositeNode" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Tasks.BehaviorExecutionHost" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Tasks.CoreTaskNode" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Tasks.CoreComposite" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Tasks.CoreDecorator" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Tasks.BehaviorSignalRelay" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Graphs.ReactiveSelectorNode" preserve="all" />
+    <type fullname="Horizen.Gameplay.Behaviors.Graphs.SwitchSubgraphNode" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime" ignoreIfMissing="1">
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalCameraData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.Bloom" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.ColorAdjustments" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.Vignette" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.ChromaticAberration" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.FilmGrain" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Core.Runtime" ignoreIfMissing="1">
+    <type fullname="UnityEngine.Rendering.Volume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeProfile" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeComponent" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeParameter" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeParameter`1" preserve="all" />
+    <type fullname="UnityEngine.Rendering.FloatParameter" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ClampedFloatParameter" preserve="all" />
+    <type fullname="UnityEngine.Rendering.MinFloatParameter" preserve="all" />
+  </assembly>
+  <assembly fullname="Horizen.Runtime">
+    <type fullname="Horizen.Gameplay.Animation.PrioritySevenPlayableAsset" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Timeline" ignoreIfMissing="1">
+    <type fullname="UnityEngine.Timeline.TimelineAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.TrackAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.AnimationTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.AudioTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.TimelineClip" preserve="all" />
+    <type fullname="UnityEngine.Timeline.AnimationPlayableAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.AudioPlayableAsset" preserve="all" />
+  </assembly>
+</linker>

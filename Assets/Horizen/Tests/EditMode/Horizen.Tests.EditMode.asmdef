@@ -1,0 +1,16 @@
+{
+  "name": "Horizen.Tests.EditMode",
+  "rootNamespace": "Horizen.Tests",
+  "references": [
+    "Horizen.Runtime",
+    "MoonSharp.Interpreter",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

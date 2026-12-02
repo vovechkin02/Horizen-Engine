@@ -76,7 +76,19 @@ namespace Opsive.UltimateCharacterController.Utility.Builders
             RuntimeAnimatorController firstPersonVisibleItemAnimatorController, bool addThirdPersonPerspective, GameObject thirdPersonObject, CharacterItemSlot thirdPersonCharacterItemSlot, 
             RuntimeAnimatorController thirdPersonObjectAnimatorController, Material invisibleShadowCasterMaterial, ActionInfo[] actionTypes)
         {
+            return BuildItem(name, itemDefinition, animatorItemID, character, slotID, addToDefaultLoadout, addFirstPersonPerspective,
+                firstPersonObject, firstPersonObjectAnimatorController, firstPersonVisibleItem, firstPersonCharacterItemSlot,
+                firstPersonVisibleItemAnimatorController, addThirdPersonPerspective, thirdPersonObject, thirdPersonCharacterItemSlot,
+                thirdPersonObjectAnimatorController, invisibleShadowCasterMaterial, actionTypes, true);
+        }
+
+        public static GameObject BuildItem(string name, ItemDefinitionBase itemDefinition, int animatorItemID, GameObject character, int slotID, bool addToDefaultLoadout, bool addFirstPersonPerspective,
+            GameObject firstPersonObject, RuntimeAnimatorController firstPersonObjectAnimatorController, GameObject firstPersonVisibleItem, CharacterItemSlot firstPersonCharacterItemSlot,
+            RuntimeAnimatorController firstPersonVisibleItemAnimatorController, bool addThirdPersonPerspective, GameObject thirdPersonObject, CharacterItemSlot thirdPersonCharacterItemSlot,
+            RuntimeAnimatorController thirdPersonObjectAnimatorController, Material invisibleShadowCasterMaterial, ActionInfo[] actionTypes, bool activate)
+        {
             var itemGameObject = new GameObject(name);
+            itemGameObject.SetActive(false);
             var itemSlotID = (character == null || (firstPersonCharacterItemSlot == null && thirdPersonCharacterItemSlot == null)) ? slotID :
                                                     (firstPersonCharacterItemSlot != null ? firstPersonCharacterItemSlot.ID : thirdPersonCharacterItemSlot.ID);
 
@@ -145,6 +157,7 @@ namespace Opsive.UltimateCharacterController.Utility.Builders
                 }
             }
 
+            itemGameObject.SetActive(activate);
             return itemGameObject;
         }
 
@@ -323,7 +336,7 @@ namespace Opsive.UltimateCharacterController.Utility.Builders
             var maxID = -1;
             if (character != null && firstPersonObject.GetComponent<FirstPersonController.Character.Identifiers.FirstPersonBaseObject>() == null) {
                 // The base object ID must be unique.
-                var baseObjects = character.GetComponentsInChildren<FirstPersonController.Character.Identifiers.FirstPersonBaseObject>();
+                var baseObjects = character.GetComponentsInChildren<FirstPersonController.Character.Identifiers.FirstPersonBaseObject>(true);
                 for (int i = 0; i < baseObjects.Length; ++i) {
                     if (baseObjects[i].ID > maxID) {
                         maxID = (int)baseObjects[i].ID;

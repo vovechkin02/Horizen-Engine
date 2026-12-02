@@ -314,7 +314,8 @@ namespace Opsive.UltimateCharacterController.Utility.Builders
 
                 if (Application.isPlaying) {
                     var characterLocomotion = character.GetComponentInParent<CharacterLocomotion>();
-                    if (characterLocomotion != null) {
+                    // Deferred Awake discovers the collider when the native arrays are initialized.
+                    if (characterLocomotion != null && characterLocomotion.Colliders != null) {
                         characterLocomotion.AddCollider(capsuleCollider);
                     }
                 }
@@ -622,18 +623,15 @@ namespace Opsive.UltimateCharacterController.Utility.Builders
             if (useUnityInputSystem) {
                 if (character.GetComponentInChildren<Shared.Input.InputSystem.UnityInputSystem>() == null) {
                     var inputGameObject = new GameObject(character.name + "Input");
+                    inputGameObject.SetActive(false);
                     inputGameObject.transform.parent = character.transform;
-                    var unityInput = inputGameObject.AddComponent<Shared.Input.InputSystem.UnityInputSystem>();
-                    var inputProxy = character.AddComponent<Shared.Input.PlayerInputProxy>();
-                    inputProxy.PlayerInput = unityInput;
-
-                    // The Input Action asset must be set on the PlayerInput.
-                    var playerInput = inputGameObject.GetComponent<UnityEngine.InputSystem.PlayerInput>();
-                    if (playerInput == null) {
-                        playerInput = inputGameObject.AddComponent<UnityEngine.InputSystem.PlayerInput>();
-                    }
+                    var playerInput = inputGameObject.AddComponent<UnityEngine.InputSystem.PlayerInput>();
                     playerInput.actions = inputActions;
                     playerInput.defaultActionMap = "Gameplay";
+                    var unityInput = inputGameObject.AddComponent<Shared.Input.InputSystem.UnityInputSystem>();
+                    inputGameObject.SetActive(true);
+                    var inputProxy = character.AddComponent<Shared.Input.PlayerInputProxy>();
+                    inputProxy.PlayerInput = unityInput;
                 }
                 return;
             }
@@ -678,12 +676,19 @@ namespace Opsive.UltimateCharacterController.Utility.Builders
         /// <param name="character">The character to add the first person objects to.</param>
         public static void AddFirstPersonObjects(GameObject character)
         {
-            var firstPersonObjects = character.GetComponentInChildren<FirstPersonController.Character.FirstPersonObjects>();
+            AddFirstPersonObjects(character, true);
+        }
+
+        public static FirstPersonController.Character.FirstPersonObjects AddFirstPersonObjects(GameObject character, bool activate)
+        {
+            var firstPersonObjects = character.GetComponentInChildren<FirstPersonController.Character.FirstPersonObjects>(true);
             if (firstPersonObjects == null) {
                 var firstPersonObjectsGameObject = new GameObject("FirstPersonObjects");
+                firstPersonObjectsGameObject.SetActive(activate);
                 firstPersonObjectsGameObject.transform.SetParentOrigin(character.transform);
-                firstPersonObjectsGameObject.AddComponent<FirstPersonController.Character.FirstPersonObjects>();
+                firstPersonObjects = firstPersonObjectsGameObject.AddComponent<FirstPersonController.Character.FirstPersonObjects>();
             }
+            return firstPersonObjects;
         }
 
         /// <summary>

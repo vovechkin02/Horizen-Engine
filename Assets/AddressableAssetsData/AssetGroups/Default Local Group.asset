@@ -1,0 +1,270 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Default Local Group
+  m_GUID: da01617d1b227994eba03fc0954b4860
+  m_SerializeEntries:
+  - m_GUID: 0679131872efe7c418679cff5ef205b4
+    m_Address: input/horizen-sample
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1034fe17afc345d59bd140da632cf2c5
+    m_Address: scripts/network_stage17_qualification
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 11163e83fde057529c2d139d66a75ab9
+    m_Address: scripts/network_priority3_qualification
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 163b114c6c8c2cd46b720552af9384e5
+    m_Address: materials/completion-three-remote
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1940ff49af9ac924cad6da12162dcaa9
+    m_Address: input/horizen-local-gamepad
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f67ffe946a9b99439198fff9a99875f
+    m_Address: materials/horizen-sample
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ffe672e9f52c6f49816754e9b5b4f7d
+    m_Address: prefabs/completion-three-remote-item
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20bf419f089356ba8645df2b0a3b419b
+    m_Address: scripts/network_priority25_qualification
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2371a7cb473fe4e418dde5e9c88d8106
+    m_Address: prefabs/priority-two-arms
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 255df4c6a66447d887d2d6f0d175ed62
+    m_Address: scripts/sample_component
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - horizen-sample-scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 26af5c8413594a5e8cae191fdc0b618b
+    m_Address: prefabs/horizen-sample
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ed17b943aa5508fae17a6500a6affbd
+    m_Address: audio/horizen-tone
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32bc7328a9b8506181a31a949e4b746b
+    m_Address: ui/horizen-row
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3708c299edca554f8855d08c68b9248f
+    m_Address: scripts/network_priority10_qualification
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 382f9b35e4c53ae4fb1a1fff4f58f387
+    m_Address: prefabs/completion-three-dual-slot-arms
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4517cad100ef58b479d89695fad6d936
+    m_Address: prefabs/completion-two-melee-hitbox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45ce8823aaefdfe4da3563a71f5e831b
+    m_Address: prefabs/horizen-ragdoll-rig
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45e902e02fe643a2b7884d509f73b6cc
+    m_Address: scripts/shared
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - horizen-sample-scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 46421bacf681554686b4a3e7ceb57ea9
+    m_Address: ui/horizen-hud-style
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d552615ad9e4b569122a7080e6274f0
+    m_Address: scripts/network_stage13_qualification
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61bbc45d0b4086047983e95c81338531
+    m_Address: behavior/priority6-fast
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64261a118000f5247b43bedc72a72bf2
+    m_Address: network/prefabs/priority3-loot
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c1a350e6146412ab1c76c46da18b595
+    m_Address: localization/horizen-en
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d1f3586dd1e38d47bc88d9b0d16c9b8
+    m_Address: animation/horizen-sample-idle
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6eed07d9ed65b6a42b5be7e9afd8a1c4
+    m_Address: network/prefabs/sample
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71ef0f825eab5d3fb5a1bc9318661a4c
+    m_Address: ui/horizen-hud
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77429385010b47a0bb142e8d609cca66
+    m_Address: localization/horizen-fr
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83418c50a4f159d479b3a0557b1dcc1c
+    m_Address: items/definitions/sample-supplies
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83f0219d11be4c842b5fa11129427fd6
+    m_Address: scenes/Stage4LevelB
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84c4b1b3723fc9c4d8e7c86d4b1c5440
+    m_Address: prefabs/priority-two-item
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8cacc7f69877c444bb51392dd295de3b
+    m_Address: animation/horizen-sample-controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d426fbd2f2cf0f46b27b5175a249590
+    m_Address: scenes/Stage4LevelA
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e7fbbc0dcbc50e8a57683eb629c392e
+    m_Address: scripts/main
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 954a25c014b4af046a8efc41bc2504e8
+    m_Address: behavior/priority6-slow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5bbcc3124c072342b8435e71779ea70
+    m_Address: ui/horizen-panel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa4ec10caa415bd47a865f3acbf90664
+    m_Address: prefabs/completion-three-remote-attachment
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aafe17c3dbf52264cbb5a2a5b5780553
+    m_Address: prefabs/horizen-renderer
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1f5c6626077cd345aadaac64c0e01b7
+    m_Address: prefabs/completion-three-remote-body
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b377ad48937dee24aba73fee81d0f75e
+    m_Address: items/rules/horizen-sample
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4843d372c214184e8c3d49fe2ee256b
+    m_Address: timeline/horizen-sample
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf85a7f38ae44fb4b00d35be69f119bd
+    m_Address: scripts/network_stage12_qualification
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df13cd96f1eb42e8b9e04afe878826ae
+    m_Address: scripts/optional
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df87747ba692b6b4c9e6c100789c7c4e
+    m_Address: behavior/priority6-channel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0ca5cdabcafc314786ce97118f237ba
+    m_Address: network/prefabs/recipe-carrier
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb3b023d393c5ee4b353a15f622c50db
+    m_Address: compute/horizen-double
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6c05512665a84e48bde2a67898c9a18
+    m_Address: animation/horizen-sample-run
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fba38bd939f19a849bcd16cafe1f2347
+    m_Address: prefabs/priority-two-projectile
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd4168faf4b50f94d9e50e9b12ec91c8
+    m_Address: items/collections/horizen-sample
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fdc6d99146e357e49b30826f63887d7b
+    m_Address: scripts/network_priority24_qualification
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 851bcf360b1559a4a8f804b64ce64a95, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 27af80d1aa63bd8458b8b6c8ca2111cf, type: 2}
+    - {fileID: 11400000, guid: b475ee99a7fef354592386a6cfb49be1, type: 2}

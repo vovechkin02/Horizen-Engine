@@ -115,7 +115,7 @@ namespace Opsive.UltimateCharacterController.Items.Actions.Modules.Shootable
         [Tooltip("Should the crosshairs spread during a recoil?")]
         [SerializeField] protected bool m_ReloadCrosshairsSpread = true;
         [Tooltip("Specifies the animator and audio state from a reload.")]
-        [SerializeField] protected AnimatorAudioStateSet m_ReloadAnimatorAudioStateSet = new AnimatorAudioStateSet();
+        [SerializeField] protected AnimatorAudioStateSet m_ReloadAnimatorAudioStateSet = new AnimatorAudioStateSet(0);
         [Tooltip("Specifies if the item should wait for the OnAnimatorItemReload animation event or wait for the specified duration before reloading.")]
         [SerializeField] protected AnimationSlotEventTrigger m_ReloadEvent = new AnimationSlotEventTrigger(true, 0);
         [Tooltip("Specifies if the item should wait for the OnAnimatorItemReloadComplete animation event or wait for the specified duration before completing the reload.")]

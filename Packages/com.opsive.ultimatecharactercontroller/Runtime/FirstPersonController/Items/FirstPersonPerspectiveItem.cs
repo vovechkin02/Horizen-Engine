@@ -34,7 +34,7 @@ namespace Opsive.UltimateCharacterController.FirstPersonController.Items
         [SerializeField] protected bool m_VRHandParent;
 #endif
         [Tooltip("Any additional objects that the item should control the location of. This is useful for dual wielding where the item should update the location of another base object.")]
-        [SerializeField] protected IDObject<FirstPersonBaseObject>[] m_AdditionalControlObjects;
+        [SerializeField] protected IDObject<FirstPersonBaseObject>[] m_AdditionalControlObjects = Array.Empty<IDObject<FirstPersonBaseObject>>();
         [Tooltip("The positional spring used for regular movement (bob, sway, etc).")]
         [SerializeField] protected Spring m_PositionSpring = new Spring();
         [Tooltip("The base positional offset for the active character. This will be added to the PositionOffset value.")]

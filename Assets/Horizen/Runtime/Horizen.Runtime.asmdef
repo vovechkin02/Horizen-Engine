@@ -1,0 +1,22 @@
+{
+  "name": "Horizen.Runtime",
+  "rootNamespace": "Horizen",
+  "references": [
+    "MoonSharp.Interpreter",
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "Opsive.UltimateCharacterController",
+    "Opsive.Shared.Runtime",
+    "Unity.InputSystem",
+    "Unity.Netcode.Runtime",
+    "com.greedyvox.ucc3u6ngo",
+    "Unity.Services.Core",
+    "Unity.Services.Core.Environments",
+    "Unity.Services.Authentication",
+    "Unity.Services.Multiplayer",
+    "Unity.Collections",
+    "Unity.Behavior",
+    "Unity.Behavior.SerializableGUID"
+  ],
+  "autoReferenced": true
+}

@@ -43,10 +43,11 @@ namespace Opsive.UltimateCharacterController.Character
             if (m_LookTransform == null) {
                 Animator animator;
                 var modelManager = GetComponent<ModelManager>();
-                if (modelManager != null) {
+                if (modelManager != null && modelManager.ActiveModel != null) {
                     animator = modelManager.ActiveModel.GetComponent<Animator>();
                 } else {
-                    animator = GetComponentInChildren<AnimationMonitorBase>(true).GetComponent<Animator>();
+                    var monitor = GetComponentInChildren<AnimationMonitorBase>(true);
+                    animator = monitor != null ? monitor.GetComponent<Animator>() : null;
                 }
 
                 if (animator != null && animator.isHuman) {
@@ -136,7 +137,8 @@ namespace Opsive.UltimateCharacterController.Character
         /// <param name="activeModel">The active character model.</param>
         private void OnSwitchModels(GameObject activeModel)
         {
-            var animator = activeModel.GetComponentInChildren<AnimationMonitorBase>(true).GetComponent<Animator>();
+            var monitor = activeModel.GetComponentInChildren<AnimationMonitorBase>(true);
+            var animator = monitor != null ? monitor.GetComponent<Animator>() : null;
 
             if (animator != null && animator.isHuman) {
                 m_LookTransform = animator.GetBoneTransform(HumanBodyBones.Head);

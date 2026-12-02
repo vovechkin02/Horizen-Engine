@@ -1,0 +1,20 @@
+{
+  "name": "Horizen.Editor",
+  "rootNamespace": "Horizen.Editor",
+  "references": [
+    "Horizen.Runtime",
+    "Unity.Addressables",
+    "Unity.Addressables.Editor",
+    "Unity.ResourceManager",
+    "Opsive.UltimateCharacterController",
+    "Opsive.Shared.Runtime",
+    "Unity.InputSystem",
+    "Unity.Netcode.Runtime",
+    "com.greedyvox.ucc3u6ngo",
+    "Unity.Behavior"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

@@ -53,110 +53,50 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpUserDataAttribute.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\HardwiredDescriptors\HardwiredMemberDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Instruction.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Compatibility\Frameworks\Base\FrameworkReflectionBase.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Debugging\IDebugger.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\MemberDescriptors\DynValueMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\DynValue.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\FunctionCallStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\REPL\ReplHistoryNavigator.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Modules\MoonSharpModuleMethodAttribute.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpUserDataMetamethodAttribute.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\TableIteratorsModule.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\MathModule.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\AssignmentStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Modules\MoonSharpModuleAttribute.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\RegistrationPolicies\PermanentRegistrationPolicy.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\AutoDescribingUserDataDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\ProxyObjects\IProxyFactory.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\ClosureContext.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\LuaBase.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\TablePair.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Errors\InternalErrorException.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\IOverloadableMemberDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\SymbolRefType.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\WhileStatement.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Script.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\Bit32Module.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\StringLib\KopiLua_StrLib.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\StandardEnumUserDataDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\CallStackItemFlags.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\IndexExpression.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\DataType.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\LoadModule.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Compatibility\Attributes.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\CoroutineModule.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\IO\FileUserData.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounter.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Modules\ModuleRegister.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\MemberDescriptors\ObjectCallbackMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpHiddenAttribute.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Debugging\SourceRef.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\REPL\ReplInterpreterScriptLoader.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\AsyncExtensions.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\IVariable.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\DebugContext.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_InstructionLoop.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Modules\CoreModules.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\CoroutineState.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_Scope.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\LinqHelpers.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\ErrorHandlingModule.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Serialization\SerializationExtensions.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpHideMemberAttribute.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\FunctionCallExpression.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\HardwiredDescriptors\DefaultValue.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\ScriptOptions.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\OverloadedMethodMemberDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\TypeValidationFlags.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\UserData.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Expression_.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\UnaryOperatorExpression.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\RepeatStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\StringModule.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Serialization\Json\JsonEmptyArray.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounters\GlobalPerformanceStopwatch.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Lexer\TokenType.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Platforms\PlatformAutoDetector.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\JsonModule.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\Converters\ScriptToClrConversions.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Lexer\Token.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\ProxyObjects\DelegateProxyFactory.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Errors\DynamicExpressionException.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\LuaBase_CLib.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\Tools.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\IoModule.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Compatibility\Frameworks\Base\FrameworkBase.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\BinaryOperatorExpression.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CodeAnalysis\AstNode.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\Coroutine.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\GotoStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Errors\SyntaxErrorException.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\RegistrationPolicies\IRegistrationPolicy.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Loaders\EmbeddedResourcesScriptLoader.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\TailCallData.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Lexer\Lexer.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\OsTimeModule.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Compatibility\Frameworks\Base\FrameworkClrBase.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Loaders\ScriptLoaderBase.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\IScriptPrivateResource.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\BuildTimeScopeBlock.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\IUserDataType.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\OpCode.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ProxyUserDataDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\REPL\ReplInterpreter.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\PropertyMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\BuildTimeScopeFrame.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Loop.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\LuaState.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\RegistrationPolicies\DefaultRegistrationPolicy.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\ScriptGlobalOptions.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\ChunkStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataStructs\MultiDictionary.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpVisibleAttribute.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\TableConstructor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Errors\InterpreterException.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\ReturnStatement.cs" />
@@ -168,53 +108,154 @@
     <Compile Include="Assets\MoonSharp\Runtime\DataStructs\FastStack.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\IO\UndisposableStream.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\StandardGenericsUserDataDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\CompositeStatement.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\DynamicExpression.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\IWireableDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\LiteralExpression.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_Coroutines.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\IO\BinDumpBinaryReader.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\FieldMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\RefIdObject.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\RuntimeScopeBlock.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\RegistrationPolicies\AutomaticRegistrationPolicy.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\Table.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_BinaryDump.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\BuildTimeScope.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Serialization\Json\JsonTableConverter.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\UserDataRegistries\ExtensionMethodsRegistry.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Options\FuzzySymbolMatchingBehavior.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\FunctionDefinitionExpression.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\HardwiredDescriptors\HardwiredUserDataDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceResult.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounterType.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Errors\ScriptRuntimeException.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\OpCodeMetadataType.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Debugging\WatchType.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\IO\BinaryEncoding.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\ForEachLoopStatement.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Loaders\FileSystemScriptLoader.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\LuaLBuffer.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\IOptimizableDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\ScriptLoadingContext.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\ByteCode.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounters\IPerformanceStopwatch.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\PropertyTableAssigner.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\AdjustmentExpression.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\UserDataMemberType.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\CharPtr.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\ScopeBlockStatement.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Modules\MoonSharpModuleConstantAttribute.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_Errors.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\ExecutionState.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\IGeneratorUserDataDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Platforms\IPlatformAccessor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\EventMemberDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\TableModule.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\ExprListExpression.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\OsSystemModule.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\DispatchingUserDataDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Loaders\IScriptLoader.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Options\ColonOperatorBehaviour.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Debugging\WatchItem.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Serialization\ObjectValueConverter.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Platforms\StandardFileType.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_IExecutionContext.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Serialization\Json\JsonNull.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\Converters\ClrToScriptConversions.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\PredefinedUserData\EnumerableWrapper.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\InstructionFieldUsage.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Debugging\DebuggerAction.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounters\PerformanceStopwatch.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\DebugModule.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\DynamicExprExpression.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\DescriptorHelpers.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\CallbackArguments.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\IUserDataDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_UtilityFunctions.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\CompositeUserDataDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\MemberDescriptorAccess.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\IO\StreamFileUserDataBase.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\NameSpace_XmlHelp.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpUserDataAttribute.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\HardwiredDescriptors\HardwiredMemberDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Instruction.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\MemberDescriptors\DynValueMemberDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Modules\MoonSharpModuleMethodAttribute.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\REPL\ReplHistoryNavigator.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpUserDataMetamethodAttribute.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\TableIteratorsModule.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\MathModule.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\AssignmentStatement.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Modules\MoonSharpModuleAttribute.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\RegistrationPolicies\PermanentRegistrationPolicy.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\ClosureContext.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\TablePair.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\IOverloadableMemberDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\SymbolRefType.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\StandardEnumUserDataDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\LoadModule.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\CoroutineModule.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounter.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Modules\ModuleRegister.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statement.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\MemberDescriptors\ObjectCallbackMemberDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\REPL\ReplInterpreterScriptLoader.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\AsyncExtensions.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\IVariable.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\DebugContext.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_InstructionLoop.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Modules\CoreModules.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\CoroutineState.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\LinqHelpers.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Serialization\SerializationExtensions.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpHideMemberAttribute.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\HardwiredDescriptors\DefaultValue.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\ScriptOptions.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\TypeValidationFlags.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\OverloadedMethodMemberDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\UserData.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\RepeatStatement.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\StringModule.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounters\GlobalPerformanceStopwatch.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Lexer\TokenType.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Platforms\PlatformAutoDetector.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Lexer\Token.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\ProxyObjects\DelegateProxyFactory.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\LuaBase_CLib.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Compatibility\Frameworks\Base\FrameworkBase.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\BinaryOperatorExpression.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\CodeAnalysis\AstNode.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Errors\SyntaxErrorException.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\TailCallData.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Loaders\ScriptLoaderBase.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\BuildTimeScopeBlock.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\IUserDataType.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ProxyUserDataDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\REPL\ReplInterpreter.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\PropertyMemberDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\ScriptGlobalOptions.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\DataStructs\MultiDictionary.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpVisibleAttribute.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\CompositeStatement.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\IWireableDescriptor.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_Coroutines.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\FieldMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Loaders\UnityAssetsScriptLoader.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\PredefinedUserData\AnonWrapper.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Platforms\LimitedPlatformAccessor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\BasicModule.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\RegistrationPolicies\AutomaticRegistrationPolicy.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\InteropAccessMode.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\Table.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_BinaryDump.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\IUserDataMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\LabelStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\BuildTimeScope.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Serialization\Json\JsonTableConverter.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\MethodMemberDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\UserDataRegistries\ExtensionMethodsRegistry.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Options\FuzzySymbolMatchingBehavior.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\ForLoopStatement.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\NodeBase.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\Converters\StringConversions.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\FunctionDefinitionExpression.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\CustomConvertersCollection.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\HardwiredDescriptors\HardwiredUserDataDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Platforms\PlatformAccessorBase.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceResult.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceStatistics.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Compatibility\Framework.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounterType.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\LoopTracker.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Errors\ScriptRuntimeException.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\OpCodeMetadataType.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\MemberDescriptors\FunctionMemberDescriptorBase.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataStructs\LinkedListIndex.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Debugging\WatchType.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\IO\BinaryEncoding.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\ForEachLoopStatement.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\Attributes\MoonSharpPropertyAttribute.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Loaders\FileSystemScriptLoader.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\LuaLBuffer.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\ParameterDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\MemberDescriptors\ArrayMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\MetaTableModule.cs" />
@@ -223,72 +264,33 @@
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\IfStatement.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Debugging\SourceCode.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\YieldRequest.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\IOptimizableDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\DynamicModule.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\ScriptLoadingContext.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\ByteCode.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounters\IPerformanceStopwatch.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\AdjustmentExpression.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\PropertyTableAssigner.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\UserDataMemberType.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\LuaStateInterop\CharPtr.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataStructs\ReferenceEqualityComparer.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Platforms\StandardPlatformAccessor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounters\DummyPerformanceStopwatch.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\Converters\NumericConversions.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\ScopeBlockStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Modules\MoonSharpModuleConstantAttribute.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_Errors.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\ExecutionState.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\IO\StandardIOFileUserDataBase.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\IGeneratorUserDataDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Platforms\IPlatformAccessor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\EventMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\ReflectionSpecialNames.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\TableModule.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Debugging\DebugService.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\SymbolRef.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\ExprListExpression.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\OsSystemModule.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\DispatchingUserDataDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Loaders\IScriptLoader.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Compatibility\Frameworks\FrameworkCLR.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\StandardUserDataDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Options\ColonOperatorBehaviour.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Debugging\WatchItem.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Serialization\ObjectValueConverter.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Fast_Interface\Loader_Fast.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\Closure.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Platforms\StandardFileType.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\ScriptExecutionContext.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_IExecutionContext.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Serialization\Json\JsonNull.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\Converters\ClrToScriptConversions.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\CallbackFunction.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\PredefinedUserData\EnumerableWrapper.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\IO\BinDumpBinaryWriter.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\IO\FileUserDataBase.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\InstructionFieldUsage.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataTypes\ScriptFunctionDelegate.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Debugging\DebuggerAction.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Diagnostics\PerformanceCounters\PerformanceStopwatch.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Loaders\InvalidScriptLoader.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\DebugModule.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Tree\Expressions\DynamicExprExpression.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\EmptyStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\DescriptorHelpers.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\DataTypes\CallbackArguments.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\IClosureBuilder.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\Converters\TableConversions.cs" />
+    <Compile Include="Assets\MoonSharp\Runtime\Execution\Scopes\IClosureBuilder.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_Debugger.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\CallStackItem.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\IMemberDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\IUserDataDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\CoreLib\StringLib\StringRange.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\InteropRegistrationPolicy.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Execution\VM\Processor\Processor_UtilityFunctions.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\CompositeUserDataDescriptor.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\Interop\BasicDescriptors\MemberDescriptorAccess.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Platforms\DotNetCorePlatformAccessor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Debugging\DebuggerCaps.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Lexer\LexerUtils.cs" />
@@ -296,10 +298,8 @@
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\EventFacade.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\HardwiredDescriptors\HardwiredMethodMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Tree\Statements\BreakStatement.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\CoreLib\IO\StreamFileUserDataBase.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\Interop\StandardDescriptors\ReflectionMemberDescriptors\ValueTypeDefaultCtorMemberDescriptor.cs" />
     <Compile Include="Assets\MoonSharp\Runtime\DataStructs\FastStackDynamic.cs" />
-    <Compile Include="Assets\MoonSharp\Runtime\NameSpace_XmlHelp.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\MoonSharp\Runtime\MoonSharp.Interpreter.asmdef" />
@@ -933,12 +933,24 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\PlaybackEngines\LinuxStandaloneSupport\UnityEditor.LinuxStandalone.Extensions.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>Assets\Photon\PhotonLibs\WebSocket\websocket-sharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Editor.Utility">
+      <HintPath>Packages\com.opsive.shared\Editor\Utility\Opsive.Shared.Editor.Utility.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="TextMateSharpPlastic">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="TextMateSharpPlastic.Grammars">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\TextMateSharp\TextMateSharpPlastic.Grammars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Game">
+      <HintPath>Packages\com.opsive.shared\Runtime\Game\Opsive.Shared.Game.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
@@ -965,22 +977,6 @@
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="log4netPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\log4netPlastic.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Mono.Cecil">
-      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Events">
-      <HintPath>Packages\com.opsive.shared\Runtime\Events\Opsive.Shared.Events.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Editor.Utility">
-      <HintPath>Packages\com.opsive.shared\Editor\Utility\Opsive.Shared.Editor.Utility.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Opsive.Shared.Editor.Managers">
       <HintPath>Packages\com.opsive.shared\Editor\Managers\Opsive.Shared.Editor.Managers.dll</HintPath>
       <Private>False</Private>
@@ -989,36 +985,40 @@
       <HintPath>Packages\com.opsive.shared\Editor\UIElements\Opsive.Shared.Editor.UIElements.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Opsive.Shared.Game">
-      <HintPath>Packages\com.opsive.shared\Runtime\Game\Opsive.Shared.Game.dll</HintPath>
+    <Reference Include="log4netPlastic">
+      <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\log4netPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Opsive.Shared.Utility">
-      <HintPath>Packages\com.opsive.shared\Runtime\Utility\Opsive.Shared.Utility.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Inventory">
-      <HintPath>Packages\com.opsive.shared\Runtime\Inventory\Opsive.Shared.Inventory.dll</HintPath>
+    <Reference Include="Opsive.Shared.Events">
+      <HintPath>Packages\com.opsive.shared\Runtime\Events\Opsive.Shared.Events.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Photon3Unity3D">
       <HintPath>Assets\Photon\PhotonLibs\netstandard2.0\Photon3Unity3D.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="websocket-sharp">
-      <HintPath>Assets\Photon\PhotonLibs\WebSocket\websocket-sharp.dll</HintPath>
+    <Reference Include="Opsive.Shared.Inventory">
+      <HintPath>Packages\com.opsive.shared\Runtime\Inventory\Opsive.Shared.Inventory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Utility">
+      <HintPath>Packages\com.opsive.shared\Runtime\Utility\Opsive.Shared.Utility.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="BehaviorDesigner.Runtime">
       <HintPath>Assets\Behavior Designer\Runtime\BehaviorDesigner.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="BehaviorDesigner.Editor">
-      <HintPath>Assets\Behavior Designer\Editor\BehaviorDesigner.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Newtonsoft.Json">
       <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BehaviorDesigner.Editor">
+      <HintPath>Assets\Behavior Designer\Editor\BehaviorDesigner.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">

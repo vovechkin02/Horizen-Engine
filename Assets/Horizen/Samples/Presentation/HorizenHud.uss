@@ -1,0 +1,19 @@
+.horizen-hud {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 300px;
+    padding: 12px;
+    background-color: rgba(20, 26, 38, 0.93);
+    border-radius: 8px;
+    color: rgb(241, 245, 249);
+}
+.horizen-title {
+    font-size: 21px;
+    -unity-font-style: bold;
+    margin-bottom: 6px;
+}
+.horizen-hud > Button {
+    margin-top: 8px;
+    height: 32px;
+}

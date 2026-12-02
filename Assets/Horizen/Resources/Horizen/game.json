@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "com.horizen.sample",
+  "name": "Horizen Stage 19 Sample",
+  "version": "0.19.30",
+  "engineVersion": "0.19.30",
+  "scripts": {
+    "entryPoint": "scripts/main",
+    "entryFunction": "main",
+    "modulePrefix": "scripts/",
+    "moduleLabel": "horizen-sample-scripts"
+  },
+  "settings": {
+    "targetFrameRate": 60,
+    "fixedTimeStep": 0.02,
+    "runInBackground": true,
+    "instructionBudget": 100000,
+    "startupTimeoutSeconds": 60
+  },
+  "assets": {
+    "preloadLabels": []
+  }
+}

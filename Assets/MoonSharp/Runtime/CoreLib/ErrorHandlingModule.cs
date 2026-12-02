@@ -60,7 +60,7 @@ namespace MoonSharp.Interpreter.CoreLib
 				catch (ScriptRuntimeException ex)
 				{
 					executionContext.PerformMessageDecorationBeforeUnwind(handlerBeforeUnwind, ex);
-					return DynValue.NewTupleNested(DynValue.False, DynValue.NewString(ex.DecoratedMessage));
+				return DynValue.NewTupleNested(DynValue.False, DynValue.NewString(ex.DecoratedMessage ?? ex.Message));
 				}
 			}
 			else if (args[0].Type != DataType.Function)

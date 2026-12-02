@@ -1,0 +1,13 @@
+#pragma kernel DoubleValues
+RWStructuredBuffer<float> Values;
+
+[numthreads(8, 1, 1)]
+void DoubleValues(uint3 id : SV_DispatchThreadID)
+{
+    uint count, stride;
+    Values.GetDimensions(count, stride);
+    if (id.x < count)
+    {
+        Values[id.x] *= 2.0;
+    }
+}

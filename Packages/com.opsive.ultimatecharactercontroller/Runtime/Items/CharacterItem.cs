@@ -57,13 +57,13 @@ namespace Opsive.UltimateCharacterController.Items
         [Tooltip("Specifies if the item should wait for the OnAnimatorItemEquipComplete animation event or wait for the specified duration before stopping the equip ability.")]
         [SerializeField] protected AnimationSlotEventTrigger m_EquipCompleteEvent = new AnimationSlotEventTrigger(false, 0f);
         [Tooltip("Specifies the animator and audio state from an equip.")]
-        [SerializeField] protected AnimatorAudioStateSet m_EquipAnimatorAudioStateSet = new AnimatorAudioStateSet();
+        [SerializeField] protected AnimatorAudioStateSet m_EquipAnimatorAudioStateSet = new AnimatorAudioStateSet(0);
         [Tooltip("Specifies if the item should wait for the OnAnimatorItemUnequip animation event or wait for the specified duration before unequipping.")]
         [SerializeField] protected AnimationSlotEventTrigger m_UnequipEvent = new AnimationSlotEventTrigger(false, 0.3f);
         [Tooltip("Specifies if the item should wait for the OnAnimatorItemUnequipComplete animation event or wait for the specified duration before stopping the unequip ability.")]
         [SerializeField] protected AnimationSlotEventTrigger m_UnequipCompleteEvent = new AnimationSlotEventTrigger(false, 0);
         [Tooltip("Specifies the animator and audio state from an unequip.")]
-        [SerializeField] protected AnimatorAudioStateSet m_UnequipAnimatorAudioStateSet = new AnimatorAudioStateSet();
+        [SerializeField] protected AnimatorAudioStateSet m_UnequipAnimatorAudioStateSet = new AnimatorAudioStateSet(0);
         [Tooltip("The ID of the UI Monitor that the item should use.")]
         [SerializeField] protected int m_UIMonitorID;
         [Tooltip("The sprite representing the icon.")]

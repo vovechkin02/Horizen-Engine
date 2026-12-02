@@ -54,25 +54,25 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Audio\AudioConfigInspector.cs" />
-    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Utility\InspectorUtility.cs" />
-    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Game\SchedulerBaseInspector.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\StateSystem\StateInspector.cs" />
-    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\InspectorDrawer.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Utility\InspectorDrawerUtility.cs" />
-    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\StateSystem\StateBehaviorInspector.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\StateSystem\PersistablePresetInspector.cs" />
-    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Input\PlayerInputInspector.cs" />
-    <Compile Include="Packages\com.opsive.shared\Editor\UI\TextControl.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Input\UnityInputBuilder.cs" />
-    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Game\ObjectPoolBaseInspector.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\DomainResetter.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Utility\InspectorStyles.cs" />
-    <Compile Include="Packages\com.opsive.shared\Editor\PackageInfo.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Input\UnityInputInspector.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Utility\ObjectInspector.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\StateSystem\UIStateBehaviorInspector.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\UIElements\GeneratedStubTypes.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\UIElements\AdditionalUnitOptions.cs" />
+    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Utility\InspectorUtility.cs" />
+    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Game\SchedulerBaseInspector.cs" />
+    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\InspectorDrawer.cs" />
+    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\StateSystem\StateBehaviorInspector.cs" />
+    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Input\PlayerInputInspector.cs" />
+    <Compile Include="Packages\com.opsive.shared\Editor\UI\TextControl.cs" />
+    <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Game\ObjectPoolBaseInspector.cs" />
+    <Compile Include="Packages\com.opsive.shared\Editor\PackageInfo.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\InspectorBase.cs" />
     <Compile Include="Packages\com.opsive.shared\Editor\Inspectors\Input\UnityInputSystemInspector.cs" />
   </ItemGroup>
@@ -729,12 +729,24 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\PlaybackEngines\LinuxStandaloneSupport\UnityEditor.LinuxStandalone.Extensions.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>Assets\Photon\PhotonLibs\WebSocket\websocket-sharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Editor.Utility">
+      <HintPath>Packages\com.opsive.shared\Editor\Utility\Opsive.Shared.Editor.Utility.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="TextMateSharpPlastic">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="TextMateSharpPlastic.Grammars">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\TextMateSharp\TextMateSharpPlastic.Grammars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Game">
+      <HintPath>Packages\com.opsive.shared\Runtime\Game\Opsive.Shared.Game.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
@@ -761,22 +773,6 @@
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="log4netPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\log4netPlastic.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Mono.Cecil">
-      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Events">
-      <HintPath>Packages\com.opsive.shared\Runtime\Events\Opsive.Shared.Events.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Editor.Utility">
-      <HintPath>Packages\com.opsive.shared\Editor\Utility\Opsive.Shared.Editor.Utility.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Opsive.Shared.Editor.Managers">
       <HintPath>Packages\com.opsive.shared\Editor\Managers\Opsive.Shared.Editor.Managers.dll</HintPath>
       <Private>False</Private>
@@ -785,28 +781,36 @@
       <HintPath>Packages\com.opsive.shared\Editor\UIElements\Opsive.Shared.Editor.UIElements.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Opsive.Shared.Game">
-      <HintPath>Packages\com.opsive.shared\Runtime\Game\Opsive.Shared.Game.dll</HintPath>
+    <Reference Include="log4netPlastic">
+      <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\log4netPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Opsive.Shared.Utility">
-      <HintPath>Packages\com.opsive.shared\Runtime\Utility\Opsive.Shared.Utility.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Inventory">
-      <HintPath>Packages\com.opsive.shared\Runtime\Inventory\Opsive.Shared.Inventory.dll</HintPath>
+    <Reference Include="Opsive.Shared.Events">
+      <HintPath>Packages\com.opsive.shared\Runtime\Events\Opsive.Shared.Events.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Photon3Unity3D">
       <HintPath>Assets\Photon\PhotonLibs\netstandard2.0\Photon3Unity3D.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="websocket-sharp">
-      <HintPath>Assets\Photon\PhotonLibs\WebSocket\websocket-sharp.dll</HintPath>
+    <Reference Include="Opsive.Shared.Inventory">
+      <HintPath>Packages\com.opsive.shared\Runtime\Inventory\Opsive.Shared.Inventory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Utility">
+      <HintPath>Packages\com.opsive.shared\Runtime\Utility\Opsive.Shared.Utility.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="BehaviorDesigner.Runtime">
       <HintPath>Assets\Behavior Designer\Runtime\BehaviorDesigner.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="BehaviorDesigner.Editor">
@@ -1365,12 +1369,12 @@
       <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="UnityEditor.TestRunner">
-      <HintPath>Library\ScriptAssemblies\UnityEditor.TestRunner.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="UnityEngine.TestRunner">
       <HintPath>Library\ScriptAssemblies\UnityEngine.TestRunner.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TestRunner">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.TestRunner.dll</HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>

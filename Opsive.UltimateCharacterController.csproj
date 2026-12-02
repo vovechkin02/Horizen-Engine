@@ -53,116 +53,56 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffectModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\Sequence.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\IForceObject.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\RandomRecoil.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\CollisionModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\FirstPersonObjects.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\RestrictRotation.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\AbilityIKTarget.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\ActionModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\MessageMonitor.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemAbilityHelper.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\TrajectoryObject.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\RemotePlayerPerspectiveMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\ItemHandler.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Respawner.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\ItemSubstateIndexStreamData.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\SlotItemMonitor.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\EnableDisableObject.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\TargetOrbit.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\InvokeUnityEvent.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\MeleeAction.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\PerspectiveItem.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\RecoilAnimatorAudioStateSelector.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\MovingPlatform.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Throwable\ProjectileModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\MeleeCounterAttack.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\MathUtility.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\QuickStart.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\ItemAddRemoveButton.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\IReloadableItem.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Drive.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ReloaderModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Drive.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\HeightChange.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\IInteractableMessage.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\EquipSwitcher.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AlignToGravityZone.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ConditionalImpactAction.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\Builders\AbilityBuilder.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\QuickStop.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\ICharacterHandler.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AssistAim.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\DetectGroundAbilityBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\SequenceRecoil.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ImpactModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\DamageIndicatorMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopActions\PlayAudioClip.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\InAirMeleeUse.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\NetworkObjectPool.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\SpawnPoint.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceEffect.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\SpawnObject.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\ItemSetAbilityBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactAction.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\ExtraModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\LocalLookSource.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\CategoryItemSetRule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\MagicAction.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\MultiplayerStatus.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\CrosshairsMonitor.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterLocomotionExtensions.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceStructs.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\DecalManager.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\ParticlePooler.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\AttackEffectModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\Identifiers\FirstPersonBaseObject.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\PivotOffset.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterLocomotion.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Generic.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\KinematicObject.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\AddRemoveItem.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\ActionModuleGroup.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\LegacyCharacterLocomotion.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\Reload.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\ItemAbility.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\MuzzleFlash.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\StateSystem\StateTrigger.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\FullScreenItemUIMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Identifiers\ThirdPersonObject.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\AnimatorUpdate.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Effects\Shake.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\MoveTowards.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\IReloadableActionModuleInterfaces.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\ImpactModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceManager.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Camera\ViewTypes\Transition.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\EquipPrevious.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\ISmoothedObject.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\CharacterMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\DamageVisualization.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Throwable\ThrowEffectModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Camera\LegacyCameraController.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\Smoke.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamagePopupBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AI\PathfindingMovement.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\ThirdPersonController\StateSystem\AOTLinker.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\RigidbodyImpulse.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\ModuleSwitcherMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\ImpactKnockBack.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Starters\AbilityStarter.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\MagicParticle.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkCharacterInventory.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\NetworkCharacterLocomotionHandler.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopActions\ToggleGameObject.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\MultiAimTargetMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\UnityEngineUtility.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Die.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\UnityEngineUtility.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\LayerManager.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetManager.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ProjectileModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\MovementTypes\Combat.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\AnimatedInteractable.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CapsuleColliderPositioner.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\AimTargetMonitor.cs" />
@@ -170,70 +110,216 @@
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\NetworkCompression.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Camera\Combat.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CasterModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\AnimationEventTrigger.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\QuickSelect.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactCollisionData.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\AddAndEquipItems.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\UsableAction.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\ItemEffect.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\Identifiers\FirstPersonObjectPivot.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\AnimatorMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\IInteractableTarget.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Throwable\ImpactModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceIdentifier.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\Use.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Effects\PlayAudioClip.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\UltimateCharacterLocomotion.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Throwable\ExtraModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\RestrictPosition.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\CharacterItemSlot.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Interactable.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ProjectileBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Starters\ComboTimeout.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\SpawnPrefab.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\Random.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\Inventory.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\ShootableAction.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\ItemSetView.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\CharacterAttributeManager.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\CharacterItemActionLogger.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\Abilities\Lean.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\StartEffect.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Ride.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\IDriveSource.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Motion\Spring.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkInteractableMonitor.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\CharacterItemPerspectiveProperties.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ObjectIdentifier.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\Builders\ItemBuilder.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Camera\TransformLook.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Camera\FirstPerson.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceType.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Slide.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\ExtraModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\RepeatButton.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ClipModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\TargetImpact.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\FireEffectModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AI\NavMeshAgentMovement.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\ILookSource.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\ItemIdentifierTracker.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\CharacterInitializer.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Rideable.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Events\UnityEvents.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\Aim.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\VR\IVRThrowableItem.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Ability.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\ItemMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\AttributeManager.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\Builders\EffectBuilder.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\CharacterItemAction.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactConditionBehaviour.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\ImpactModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AlignToGround.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Bindings\StateObjectBinding.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\IndividualItemSetRule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\StateSystem\AOTLinker.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetManagerBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\ISpawnDataObject.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ItemPickupBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\DataMap.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\TriggerModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactActions.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\ItemAttributeMonitorBinding.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\Teleport.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\MultiItemSetRule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ObjectForwardFaces.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\EquipScroll.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\VR\IVRMeleeWeapon.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\HealthPickup.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Ragdoll.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\AnimatorAudioStateSet.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\MovementTypes\FreeLook.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\DetectObjectAbilityBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\IMuzzleFlash.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\StoredInputAbilityBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\IItemToggledReceiver.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ExtraModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Remover.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\IUsableActionModuleInterfaces.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Motion\SmoothRandom.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\Explosion.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopActions\FadeMaterials.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\ItemSetEquipButton.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Effects\Effect.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\SpawnParticle.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamageProcessorModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\ItemEquipVerifier.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\RecoilObject.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\IUsableItem.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkDestructibleMonitor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\NameMap.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Fall.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\Builders\CharacterBuilder.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkCharacter.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\LightEffect.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\IObjectPickup.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\LookAt.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\GenericItemEffects.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterHandler.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamageProcessor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemIdentifierAmount.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\CharacterRespawner.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamagePopup.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Motion\AnimatorMotion.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Hitbox.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\StateSystem\StateInspectorHelper.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\SpeedChange.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\InventoryMonitor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\InventoryBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\ItemPlacement.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AlignUpDirection.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\ToggleEquip.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetGroup.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\StopMovementAnimation.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\DirectionalConstantForce.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\ShieldCollider.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\GameObjectActivator.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\FootstepTrigger.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\Builders\ViewTypeBuilder.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactActionGroupObject.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceImpact.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Identifiers\IgnoreFadeIdentifier.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\SimpleDamage.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\SpawnPointManager.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopActions\SpawnParticle.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterIK.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkRespawnerMonitor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemTypeItemSetRule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterIKBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Revive.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\GravityZone.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Health.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactActionCondition.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ObjectPickup.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\StateSystem\AOTLinker.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\VR\IVRHandHandler.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Effects\BossStomp.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\AnimationMonitorBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ItemPickup.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\Grenade.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetRuleInfocs.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffectModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\CollisionModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\FirstPersonObjects.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\RestrictRotation.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\AbilityIKTarget.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\ActionModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\MessageMonitor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\TrajectoryObject.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\ItemHandler.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\InvokeUnityEvent.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\MeleeAction.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\PerspectiveItem.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\MovingPlatform.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\QuickStart.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\ItemAddRemoveButton.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\IReloadableItem.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\IInteractableMessage.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AlignToGravityZone.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ConditionalImpactAction.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\QuickStop.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AssistAim.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\DetectGroundAbilityBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\SequenceRecoil.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ImpactModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopActions\PlayAudioClip.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\InAirMeleeUse.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceEffect.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\ItemSetAbilityBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactAction.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\CrosshairsMonitor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\AttackEffectModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\PivotOffset.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Generic.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\KinematicObject.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\AddRemoveItem.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\LegacyCharacterLocomotion.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\Reload.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\ItemAbility.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\StateSystem\StateTrigger.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\FullScreenItemUIMonitor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Identifiers\ThirdPersonObject.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\AnimatorUpdate.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Effects\Shake.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\MoveTowards.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\ImpactModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceManager.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\CharacterMonitor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\DamageVisualization.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Camera\LegacyCameraController.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\Smoke.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AI\PathfindingMovement.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamagePopupBase.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\RigidbodyImpulse.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\ImpactKnockBack.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Starters\AbilityStarter.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\NetworkCharacterLocomotionHandler.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopActions\ToggleGameObject.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\MultiAimTargetMonitor.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetManager.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\MovementTypes\Combat.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\AnimationEventTrigger.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactCollisionData.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\UsableAction.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\ItemEffect.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\Identifiers\FirstPersonObjectPivot.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\IInteractableTarget.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\Use.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Effects\PlayAudioClip.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\UltimateCharacterLocomotion.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\CharacterItemSlot.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Interactable.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Starters\ComboTimeout.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\SpawnPrefab.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\Inventory.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\ItemSetView.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\CharacterAttributeManager.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\StartEffect.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ObjectIdentifier.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Camera\TransformLook.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Camera\FirstPerson.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceType.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\RepeatButton.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\ILookSource.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Rideable.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Ability.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\AttributeManager.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\Builders\EffectBuilder.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\ImpactModule.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AlignToGround.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\PlayAudioClip.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\AttributeMonitor.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Camera\FreeLook.cs" />
@@ -243,156 +329,70 @@
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\PhysicsCast.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\UsableActionModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\ChildAnimatorMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\StateSystem\AOTLinker.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Jump.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\ModuleSwitcherGroupMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetManagerBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\ISpawnDataObject.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ItemPickupBase.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\ThirdPersonController\Items\ThirdPersonPerspectiveItem.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\MoveTowardsLocation.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\DataMap.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\TriggerModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactActions.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\PlayAudioClip.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\ItemSetGroupMonitor.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\TransformExtensions.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Identifiers\CharacterColliderBaseIdentifier.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\ItemAttributeMonitorBinding.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\Teleport.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetRule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterLayerManager.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\MultiItemSetRule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\EquipUnequip.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\Block.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Throwable\ReequipperModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\AttackModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ObjectForwardFaces.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\EquipScroll.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\VR\IVRMeleeWeapon.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\HealthPickup.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\NameIDMap.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Ragdoll.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\ShieldAction.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AbilityAttributes.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\AnimatorAudioStateSet.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Character\MovementTypes\FreeLook.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\DetectObjectAbilityBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\IMuzzleFlash.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\Camera\MaterialSwapper.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\StoredInputAbilityBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\IItemToggledReceiver.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemCollection.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ExtraModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ProjectileShooter.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Remover.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Throwable\AmmoModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\IUsableActionModuleInterfaces.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Motion\SmoothRandom.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopActions\FadeMaterials.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamagePopupMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\Explosion.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\ItemSetEquipButton.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSet.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\QuickTurn.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\AssetInfo.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Effects\Effect.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\SpawnParticle.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\Trail.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamageProcessorModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\ItemEquipVerifier.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\RecoilObject.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Throwable\ThrowerModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\IUsableItem.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\RotateTowards.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Camera\CameraControllerHandler.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkDestructibleMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\NameMap.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\SimulationManager.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\Category.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Camera\CameraController.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Fall.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\Builders\CharacterBuilder.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\EquipNext.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Melee\RecoilModule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkCharacter.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Effect\LightEffect.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\ShooterModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\CharacterHealth.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\IObjectPickup.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\HealthFlashMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\LookAt.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\GenericItemEffects.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterHandler.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\UltimateCharacterLocomotionHandler.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\Projectile.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamageProcessor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemIdentifierAmount.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\ModuleSwitcherGroupMonitorHandler.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\CharacterRespawner.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Damage\DamagePopup.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkHealthMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Motion\AnimatorMotion.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Hitbox.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\CastEffects\SpawnProjectile.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\StateSystem\StateInspectorHelper.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\MatchingRecoil.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\SpeedChange.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\ThrowableAction.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\InventoryMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\InventoryBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\ItemPlacement.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\AlignUpDirection.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\VR\VRCameraIdentifier.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ConditionalImpactReceiver.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Items\ToggleEquip.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetGroup.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\AmmoModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\ModelManager.cs" />
+    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\AmmoModule.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Idle.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\StopMovementAnimation.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\DirectionalConstantForce.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\AnimatorAudioStates\AnimatorAudioStateSelector.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\ShieldCollider.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\SphericalGravityZone.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\GameObjectActivator.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\FootstepTrigger.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\MoveWithObject.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Utility\Builders\ViewTypeBuilder.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactActionGroupObject.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Camera\ViewTypes\ViewType.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\SurfaceSystem\SurfaceImpact.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Identifiers\IgnoreFadeIdentifier.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\SimpleDamage.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Game\SpawnPointManager.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Magic\StartStopActions\SpawnParticle.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Stoppers\AbilityStopper.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\Inventory\ItemView.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterIK.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Networking\INetworkRespawnerMonitor.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemTypeItemSetRule.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterIKBase.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Revive.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\GravityZone.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\Tracer.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Interact.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\CharacterFootEffects.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Traits\Health.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Impact\ImpactActionCondition.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ObjectPickup.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\FirstPersonController\StateSystem\AOTLinker.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\VR\IVRHandHandler.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Effects\BossStomp.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\ItemAssist\Shell.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\MovementType.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemType.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\AnimationMonitorBase.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\AgentHandler.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\CharacterAssist\ItemPickup.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Objects\Grenade.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Character\Abilities\Pickup.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Items\Actions\Modules\Shootable\HitscanShooter.cs" />
-    <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\Inventory\ItemSetRuleInfocs.cs" />
     <Compile Include="Packages\com.opsive.ultimatecharactercontroller\Runtime\UI\PersistentItemMonitor.cs" />
   </ItemGroup>
   <ItemGroup>
@@ -1027,12 +1027,24 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\PlaybackEngines\LinuxStandaloneSupport\UnityEditor.LinuxStandalone.Extensions.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>Assets\Photon\PhotonLibs\WebSocket\websocket-sharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Editor.Utility">
+      <HintPath>Packages\com.opsive.shared\Editor\Utility\Opsive.Shared.Editor.Utility.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="TextMateSharpPlastic">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="TextMateSharpPlastic.Grammars">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\TextMateSharp\TextMateSharpPlastic.Grammars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Game">
+      <HintPath>Packages\com.opsive.shared\Runtime\Game\Opsive.Shared.Game.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
@@ -1059,22 +1071,6 @@
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="log4netPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\log4netPlastic.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Mono.Cecil">
-      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Events">
-      <HintPath>Packages\com.opsive.shared\Runtime\Events\Opsive.Shared.Events.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Editor.Utility">
-      <HintPath>Packages\com.opsive.shared\Editor\Utility\Opsive.Shared.Editor.Utility.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Opsive.Shared.Editor.Managers">
       <HintPath>Packages\com.opsive.shared\Editor\Managers\Opsive.Shared.Editor.Managers.dll</HintPath>
       <Private>False</Private>
@@ -1083,28 +1079,36 @@
       <HintPath>Packages\com.opsive.shared\Editor\UIElements\Opsive.Shared.Editor.UIElements.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Opsive.Shared.Game">
-      <HintPath>Packages\com.opsive.shared\Runtime\Game\Opsive.Shared.Game.dll</HintPath>
+    <Reference Include="log4netPlastic">
+      <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\log4netPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Opsive.Shared.Utility">
-      <HintPath>Packages\com.opsive.shared\Runtime\Utility\Opsive.Shared.Utility.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Inventory">
-      <HintPath>Packages\com.opsive.shared\Runtime\Inventory\Opsive.Shared.Inventory.dll</HintPath>
+    <Reference Include="Opsive.Shared.Events">
+      <HintPath>Packages\com.opsive.shared\Runtime\Events\Opsive.Shared.Events.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Photon3Unity3D">
       <HintPath>Assets\Photon\PhotonLibs\netstandard2.0\Photon3Unity3D.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="websocket-sharp">
-      <HintPath>Assets\Photon\PhotonLibs\WebSocket\websocket-sharp.dll</HintPath>
+    <Reference Include="Opsive.Shared.Inventory">
+      <HintPath>Packages\com.opsive.shared\Runtime\Inventory\Opsive.Shared.Inventory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Utility">
+      <HintPath>Packages\com.opsive.shared\Runtime\Utility\Opsive.Shared.Utility.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="BehaviorDesigner.Runtime">
       <HintPath>Assets\Behavior Designer\Runtime\BehaviorDesigner.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="BehaviorDesigner.Editor">

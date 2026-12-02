@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="hud" class="horizen-hud">
+        <ui:Label name="title" text="Horizen Engine" class="horizen-title" />
+        <ui:Label name="status" text="Presentation ready" />
+        <ui:ProgressBar name="progress" title="Demo progress" low-value="0" high-value="100" value="60" />
+        <ui:Slider name="volume" label="Volume" low-value="0" high-value="1" value="0.5" />
+        <ui:Button name="play" text="Play sample sound" />
+    </ui:VisualElement>
+</ui:UXML>

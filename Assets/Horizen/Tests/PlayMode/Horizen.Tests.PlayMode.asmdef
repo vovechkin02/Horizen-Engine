@@ -1,0 +1,16 @@
+{
+  "name": "Horizen.Tests.PlayMode",
+  "rootNamespace": "Horizen.Tests",
+  "references": [
+    "Horizen.Runtime",
+    "MoonSharp.Interpreter",
+    "Unity.Behavior",
+    "Unity.Behavior.SerializableGUID",
+    "Unity.Netcode.Runtime",
+    "Unity.InputSystem"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

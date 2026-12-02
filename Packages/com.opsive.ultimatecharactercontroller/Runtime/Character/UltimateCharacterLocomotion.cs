@@ -540,14 +540,14 @@ namespace Opsive.UltimateCharacterController.Character
 #else
             var hasPerspectiveMonitor = false;
 #endif
-            // If the character doesn't have the PerspectiveMonitor then the perspective depends on the look source.
+            // A camera supplies the perspective. A local look source has no view, so use the active movement type.
             if (!hasPerspectiveMonitor) {
                 if (lookSource != null) {
                     var cameraController = lookSource as UltimateCharacterController.Camera.CameraController;
                     if (cameraController != null) {
                         m_FirstPersonPerspective = cameraController.ActiveViewType.FirstPersonPerspective;
                     } else {
-                        m_FirstPersonPerspective = false;
+                        m_FirstPersonPerspective = m_ActiveMovementType != null && m_ActiveMovementType.FirstPersonPerspective;
                     }
                 }
                 EventHandler.ExecuteEvent<bool>(m_GameObject, "OnCharacterChangePerspectives", m_FirstPersonPerspective);

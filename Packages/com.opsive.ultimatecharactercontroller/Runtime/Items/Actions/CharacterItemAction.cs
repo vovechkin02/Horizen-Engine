@@ -51,7 +51,7 @@ namespace Opsive.UltimateCharacterController.Items.Actions
         [Tooltip("A description of the action.")]
         [SerializeField] protected string m_ActionDescription;
         [Tooltip("A component used to manage what information gets logged.")]
-        [SerializeField] protected CharacterItemActionLogger m_DebugLogger;
+        [SerializeField] protected CharacterItemActionLogger m_DebugLogger = new CharacterItemActionLogger();
         
         public bool IsDebugging => m_DebugLogger.IsDebugging;
         

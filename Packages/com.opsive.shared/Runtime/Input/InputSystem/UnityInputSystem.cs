@@ -67,6 +67,7 @@ namespace Opsive.Shared.Input.InputSystem
             }
         }
         public bool EnableCursorWithEscape { get { return m_EnableCursorWithEscape; } set { m_EnableCursorWithEscape = value; } }
+        public bool DisablePlayerInput { get => m_DisablePlayerInput; set => m_DisablePlayerInput = value; }
 #if UNITY_EDITOR || !(UNITY_IPHONE || UNITY_ANDROID || UNITY_WP_8_1 || UNITY_BLACKBERRY)
         public bool PreventLookMovementWithEscape { get { return m_PreventLookVectorChanges; } set { m_PreventLookVectorChanges = value; } }
 #endif

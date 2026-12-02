@@ -53,42 +53,42 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputSystem\OnScreenControls.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Camera\CameraUtility.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Game\Scheduler.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Utility\GlobalDictionary.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\DefaultPreset.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\StandaloneInput.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Audio\PlayResult.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputSystem\UnityInputSystem.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualButton.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\StateBehavior.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Audio\AudioMusic.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\State.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualTouchpad.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Audio\AudioClipInfo.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\UI\Text.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\PersistablePreset.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Input\ActiveInputEvent.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualAxis.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Input\IPlayerInput.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualControlsManager.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Audio\AudioConfig.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\StateManager.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\UI\TextComponent.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualInput.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Audio\AudioManagerModule.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Input\PlayerInputProxy.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\IStateOwner.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Game\ObjectPool.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\Audio\AudioManager.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Audio\AudioClipSet.cs" />
-    <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\Preset.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualControl.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Character\ICharacter.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\StateObject.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputBase.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualJoystick.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputSystem\OnScreenControls.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Camera\CameraUtility.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Game\Scheduler.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\StandaloneInput.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputSystem\UnityInputSystem.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\State.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualTouchpad.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Audio\AudioClipInfo.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Input\ActiveInputEvent.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualAxis.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Input\InputManager\VirtualControls\VirtualControlsManager.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\IStateOwner.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\Audio\AudioManager.cs" />
+    <Compile Include="Packages\com.opsive.shared\Runtime\StateSystem\Preset.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\UI\RelativeTooltip.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Camera\ICamera.cs" />
     <Compile Include="Packages\com.opsive.shared\Runtime\Networking\INetworkInfo.cs" />
@@ -731,12 +731,24 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\PlaybackEngines\LinuxStandaloneSupport\UnityEditor.LinuxStandalone.Extensions.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>Assets\Photon\PhotonLibs\WebSocket\websocket-sharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Editor.Utility">
+      <HintPath>Packages\com.opsive.shared\Editor\Utility\Opsive.Shared.Editor.Utility.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="TextMateSharpPlastic">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="TextMateSharpPlastic.Grammars">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\TextMateSharp\TextMateSharpPlastic.Grammars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Game">
+      <HintPath>Packages\com.opsive.shared\Runtime\Game\Opsive.Shared.Game.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
@@ -763,22 +775,6 @@
       <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="log4netPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\log4netPlastic.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Mono.Cecil">
-      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Events">
-      <HintPath>Packages\com.opsive.shared\Runtime\Events\Opsive.Shared.Events.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Editor.Utility">
-      <HintPath>Packages\com.opsive.shared\Editor\Utility\Opsive.Shared.Editor.Utility.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Opsive.Shared.Editor.Managers">
       <HintPath>Packages\com.opsive.shared\Editor\Managers\Opsive.Shared.Editor.Managers.dll</HintPath>
       <Private>False</Private>
@@ -787,28 +783,36 @@
       <HintPath>Packages\com.opsive.shared\Editor\UIElements\Opsive.Shared.Editor.UIElements.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Opsive.Shared.Game">
-      <HintPath>Packages\com.opsive.shared\Runtime\Game\Opsive.Shared.Game.dll</HintPath>
+    <Reference Include="log4netPlastic">
+      <HintPath>Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96\Lib\Editor\log4netPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Opsive.Shared.Utility">
-      <HintPath>Packages\com.opsive.shared\Runtime\Utility\Opsive.Shared.Utility.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Opsive.Shared.Inventory">
-      <HintPath>Packages\com.opsive.shared\Runtime\Inventory\Opsive.Shared.Inventory.dll</HintPath>
+    <Reference Include="Opsive.Shared.Events">
+      <HintPath>Packages\com.opsive.shared\Runtime\Events\Opsive.Shared.Events.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Photon3Unity3D">
       <HintPath>Assets\Photon\PhotonLibs\netstandard2.0\Photon3Unity3D.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="websocket-sharp">
-      <HintPath>Assets\Photon\PhotonLibs\WebSocket\websocket-sharp.dll</HintPath>
+    <Reference Include="Opsive.Shared.Inventory">
+      <HintPath>Packages\com.opsive.shared\Runtime\Inventory\Opsive.Shared.Inventory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Opsive.Shared.Utility">
+      <HintPath>Packages\com.opsive.shared\Runtime\Utility\Opsive.Shared.Utility.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="BehaviorDesigner.Runtime">
       <HintPath>Assets\Behavior Designer\Runtime\BehaviorDesigner.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="BehaviorDesigner.Editor">

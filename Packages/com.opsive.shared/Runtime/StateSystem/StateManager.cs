@@ -340,7 +340,12 @@ namespace Opsive.Shared.StateSystem
         {
             if (m_LinkedGameObjectList.TryGetValue(stateGameObject, out var linkedGameObjects)) {
                 for (int i = 0; i < linkedGameObjects.Count; ++i) {
-                    SetStateInternal(linkedGameObjects[i], stateName, active);
+                    var linked = linkedGameObjects[i];
+                    if (linked == null) {
+                        linkedGameObjects.RemoveAt(i--);
+                        continue;
+                    }
+                    SetStateInternal(linked, stateName, active);
                 }
             }
         }

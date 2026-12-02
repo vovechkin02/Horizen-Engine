@@ -1,0 +1,174 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-45061044697843906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c02bb70996b49eba31d0c206e28da24, type: 3}
+  m_Name: Slow Blackboard
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.RuntimeBlackboardAsset
+  VersionTimestamp: 0
+  AssetID:
+    m_Value0: 3883965580924071733
+    m_Value1: 15611910898598769469
+  m_Blackboard:
+    m_Variables:
+    - rid: 4884585953619607552
+    - rid: 4884585953619607553
+  m_SharedBlackboardVariableGuids: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 4884585953619607552
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 0}
+    - rid: 4884585953619607553
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 17515532285742858553
+          m_Value1: 16798896098034153587
+        Name: score
+        m_Value: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db920e62f70f420bb33c771449926fa4, type: 3}
+  m_Name: Slow
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraph
+  Graphs:
+  - rid: 4884585953382105091
+  m_DebugInfo: {fileID: 0}
+  m_WasCompileWithPlaceholderNode: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 4884585953382105091
+      type: {class: BehaviorGraphModule, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        AuthoringAssetID:
+          m_Value0: 8218247977244275416
+          m_Value1: 5032944643407790007
+        m_DebugInfo: {fileID: 0}
+        BlackboardReference:
+          rid: 4884585953382105092
+        BlackboardGroupReferences: []
+        Root:
+          rid: 4884585953382105093
+        m_VersionTimestamp: 0
+    - rid: 4884585953382105092
+      type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        m_Blackboard:
+          rid: 4884585953382105094
+        m_Source: {fileID: -45061044697843906}
+    - rid: 4884585953382105093
+      type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        ID:
+          m_Value0: 151516059755299588
+          m_Value1: 12460688152475732833
+        Graph:
+          rid: 4884585953382105091
+        m_Parent:
+          rid: -2
+        m_Child:
+          rid: 4884585953382105095
+        Repeat: 0
+        AllowMultipleRepeatsPerTick: 0
+    - rid: 4884585953382105094
+      type: {class: Blackboard, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        m_Variables:
+        - rid: 4884585953382105096
+        - rid: 4884585953382105097
+    - rid: 4884585953382105095
+      type: {class: SequenceComposite, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        ID:
+          m_Value0: 5098343323769563511
+          m_Value1: 944016116197044743
+        Graph:
+          rid: 4884585953382105091
+        m_Parent:
+          rid: 4884585953382105093
+        m_Children:
+        - rid: 4884585953382105098
+        - rid: 4884585953382105099
+        m_RegisteredObservers: []
+    - rid: 4884585953382105096
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 0}
+    - rid: 4884585953382105097
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 17515532285742858553
+          m_Value1: 16798896098034153587
+        Name: score
+        m_Value: 0
+    - rid: 4884585953382105098
+      type: {class: WaitFramesAction, ns: , asm: Unity.Behavior}
+      data:
+        ID:
+          m_Value0: 3190997687104218260
+          m_Value1: 12796765742901404963
+        Graph:
+          rid: 4884585953382105091
+        m_Parent:
+          rid: 4884585953382105095
+        NumFrames:
+          rid: 4884585953382105100
+    - rid: 4884585953382105099
+      type: {class: SetVariableValueAction, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        ID:
+          m_Value0: 9270710702248302140
+          m_Value1: 17066389693891564424
+        Graph:
+          rid: 4884585953382105091
+        m_Parent:
+          rid: 4884585953382105095
+        Variable:
+          rid: 4884585953382105097
+        Value:
+          rid: 4884585953382105101
+    - rid: 4884585953382105100
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 120
+    - rid: 4884585953382105101
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 11
